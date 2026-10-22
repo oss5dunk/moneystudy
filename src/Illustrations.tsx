@@ -1646,7 +1646,179 @@ const Productivity: React.FC = () => {
   );
 };
 
+/* ---------- dividend / tax reels (2026-10-23) ---------- */
+
+const CashQ: React.FC = () => {
+  const frame = useCurrentFrame();
+  const pop = useSpringAt(2);
+  const tag = useSpringAt(40, 9);
+  return (
+    <g>
+      <Cloud x={150} y={110} s={0.7} />
+      <Cloud x={860} y={120} s={0.6} />
+      <rect x="60" y="500" width="880" height="40" rx="14" fill="url(#gWood)" {...S} />
+      <g transform={`translate(500 500) scale(${pop}) translate(-500 -500)`}>
+        <Office x={330} y={500} s={1.2} />
+      </g>
+      {[0, 1, 2].map((i) => {
+        const t = ((frame + i * 14) % 50) / 50;
+        return (
+          <g key={i} transform={`translate(${470 + t * 260} ${300 - Math.sin(t * Math.PI) * 110 + t * 150})`} opacity={1 - t * 0.4}>
+            <Coin x={0} y={0} s={1.2} />
+          </g>
+        );
+      })}
+      <g transform={`translate(780 330) scale(${tag})`}>
+        <circle r="62" fill="#fff" {...S} />
+        <text y="26" textAnchor="middle" fontFamily={fontFamily} fontSize="88" fill="#ff6b3d">?</text>
+      </g>
+      <g transform={`translate(500 565) scale(${tag})`}>
+        <Tag x={0} y={0} text="배당금만 받고 팔면 공짜?" color="#ff8a3d" size={34} />
+      </g>
+    </g>
+  );
+};
+
+const DivRate: React.FC = () => {
+  const pop = useSpringAt(2);
+  const a = useSpringAt(14, 10);
+  const b = useSpringAt(30, 10);
+  const tag = useSpringAt(46, 9);
+  return (
+    <g>
+      <Cloud x={150} y={110} s={0.7} />
+      <Cloud x={860} y={120} s={0.6} />
+      <g transform={`translate(500 330) scale(${pop}) translate(-500 -330)`}>
+        <g transform={`translate(260 330) scale(${a})`}>
+          <rect x="-160" y="-110" width="320" height="220" rx="28" fill="#fff" {...S} />
+          <text y="-30" textAnchor="middle" fontFamily={fontFamily} fontSize="40" fill={INK}>주가</text>
+          <text y="50" textAnchor="middle" fontFamily={fontFamily} fontSize="60" fill="#2f6bff">260,000원</text>
+        </g>
+        <g transform={`translate(740 330) scale(${b})`}>
+          <rect x="-160" y="-110" width="320" height="220" rx="28" fill="#fff6c8" {...S} />
+          <text y="-30" textAnchor="middle" fontFamily={fontFamily} fontSize="40" fill={INK}>배당금</text>
+          <text y="50" textAnchor="middle" fontFamily={fontFamily} fontSize="60" fill="#ff8a3d">4,600원</text>
+        </g>
+        <text x="500" y="345" textAnchor="middle" fontFamily={fontFamily} fontSize="90" fill={INK}>÷</text>
+      </g>
+      <g transform={`translate(500 565) scale(${tag})`}>
+        <Tag x={0} y={0} text="시가배당률 약 1.8%" color="#2fa84f" size={40} />
+      </g>
+    </g>
+  );
+};
+
+const ExDiv: React.FC = () => {
+  const frame = useCurrentFrame();
+  const pop = useSpringAt(2);
+  const tag = useSpringAt(44, 9);
+  const drop = Math.min(1, Math.max(0, (frame - 22) / 20));
+  return (
+    <g>
+      <Cloud x={150} y={110} s={0.7} />
+      <Cloud x={860} y={120} s={0.6} />
+      <rect x="60" y="500" width="880" height="40" rx="14" fill="url(#gWood)" {...S} />
+      <g transform={`translate(500 500) scale(${pop}) translate(-500 -500)`}>
+        <rect x="230" y="200" width="170" height="300" rx="18" fill="#7fb7ff" {...S} />
+        <text x="315" y="180" textAnchor="middle" fontFamily={fontFamily} fontSize="36" fill={INK}>배당 전</text>
+        <rect x="600" y={200 + 70 * drop} width="170" height={300 - 70 * drop} rx="18" fill="#ff8f8f" {...S} />
+        <text x="685" y="180" textAnchor="middle" fontFamily={fontFamily} fontSize="36" fill={INK}>배당 후</text>
+        <g transform={`translate(${430 + drop * 140} ${300 - drop * 20})`}>
+          <Coin x={0} y={0} s={1.4} />
+        </g>
+      </g>
+      <g transform={`translate(500 565) scale(${tag})`}>
+        <Tag x={0} y={0} text="배당락: 준 만큼 주가가 내려요" color="#ff4d4d" size={32} />
+      </g>
+    </g>
+  );
+};
+
+const TaxBomb: React.FC = () => {
+  const frame = useCurrentFrame();
+  const pop = useSpringAt(2);
+  const tag = useSpringAt(40, 9);
+  const shake = Math.sin(frame / 2) * 4;
+  return (
+    <g>
+      <Cloud x={150} y={110} s={0.7} />
+      <Cloud x={860} y={120} s={0.6} />
+      <g transform={`translate(${500 + shake} 360) scale(${pop})`}>
+        <path d="M60,-150 Q110,-210 150,-170" fill="none" stroke={INK} strokeWidth="12" strokeLinecap="round" />
+        <circle cx="0" cy="0" r="150" fill="#3b3f4d" {...S} />
+        <rect x="-34" y="-176" width="68" height="40" rx="10" fill="#7b7f8f" {...S} />
+        <text y="28" textAnchor="middle" fontFamily={fontFamily} fontSize="96" fill="#ffd84d">50%</text>
+        <Sparkle x={160} y={-190} size={34} color="#ffd84d" />
+      </g>
+      <g transform={`translate(500 565) scale(${tag})`}>
+        <Tag x={0} y={0} text="세금이 최대 절반까지?" color="#ff4d4d" size={36} />
+      </g>
+    </g>
+  );
+};
+
+const TaxCut: React.FC = () => {
+  const frame = useCurrentFrame();
+  const pop = useSpringAt(2);
+  const tag = useSpringAt(44, 9);
+  const g = Math.min(1, Math.max(0, (frame - 10) / 22));
+  return (
+    <g>
+      <Cloud x={150} y={110} s={0.7} />
+      <Cloud x={860} y={120} s={0.6} />
+      <rect x="60" y="500" width="880" height="40" rx="14" fill="url(#gWood)" {...S} />
+      <g transform={`translate(500 500) scale(${pop}) translate(-500 -500)`}>
+        <rect x="230" y={500 - 300 * g} width="190" height={300 * g} rx="18" fill="#ff6b6b" {...S} />
+        <text x="325" y={500 - 300 * g - 16} textAnchor="middle" fontFamily={fontFamily} fontSize="46" fill={INK}>최대 50%</text>
+        <rect x="580" y={500 - 170 * g} width="190" height={170 * g} rx="18" fill="#5bd18a" {...S} />
+        <text x="675" y={500 - 170 * g - 16} textAnchor="middle" fontFamily={fontFamily} fontSize="46" fill={INK}>14~30%</text>
+        <path d="M440,330 L560,330" stroke={INK} strokeWidth="10" strokeLinecap="round" />
+        <path d="M530,305 L565,330 L530,355" fill="none" stroke={INK} strokeWidth="10" strokeLinecap="round" strokeLinejoin="round" />
+      </g>
+      <g transform={`translate(500 565) scale(${tag})`}>
+        <Tag x={0} y={0} text="고배당주는 분리과세" color="#2fa84f" size={36} />
+      </g>
+    </g>
+  );
+};
+
+const Pref: React.FC = () => {
+  const pop = useSpringAt(2);
+  const a = useSpringAt(12, 10);
+  const b = useSpringAt(26, 10);
+  const tag = useSpringAt(44, 9);
+  return (
+    <g>
+      <Cloud x={150} y={110} s={0.7} />
+      <Cloud x={860} y={120} s={0.6} />
+      <g transform={`translate(500 330) scale(${pop}) translate(-500 -330)`}>
+        <g transform={`translate(270 330) scale(${a})`}>
+          <rect x="-150" y="-150" width="300" height="300" rx="26" fill="#fff" {...S} />
+          <text y="-70" textAnchor="middle" fontFamily={fontFamily} fontSize="44" fill={INK}>보통주</text>
+          <Coin x={0} y={20} s={1.4} />
+        </g>
+        <g transform={`translate(730 330) scale(${b})`}>
+          <rect x="-150" y="-150" width="300" height="300" rx="26" fill="#fff6c8" {...S} />
+          <text y="-70" textAnchor="middle" fontFamily={fontFamily} fontSize="44" fill={INK}>우선주</text>
+          <Coin x={-45} y={20} s={1.2} />
+          <Coin x={45} y={20} s={1.2} />
+          <Coin x={0} y={90} s={1.2} />
+        </g>
+      </g>
+      <g transform={`translate(500 565) scale(${tag})`}>
+        <Tag x={0} y={0} text="우선주는 배당을 더 주는 편" color="#ff8a3d" size={34} />
+      </g>
+    </g>
+  );
+};
+
 export const ART: Record<string, React.FC> = {
+  cashq: CashQ,
+  divrate: DivRate,
+  exdiv: ExDiv,
+  taxbomb: TaxBomb,
+  taxcut: TaxCut,
+  pref: Pref,
   discount: Discount,
   ratesup: RatesUp,
   growth: Growth,

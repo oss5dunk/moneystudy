@@ -55,4 +55,10 @@ export const ART_BG: Record<string, string> = {
   debt: "#eadcff",
   aiinvest: "#d8e8ff",
   productivity: "#ddf5e3",
+  cashq: "#fff1c9",
+  divrate: "#d8e8ff",
+  exdiv: "#ffe8ee",
+  taxbomb: "#ffe3d1",
+  taxcut: "#ddf5e3",
+  pref: "#eadcff",
 };

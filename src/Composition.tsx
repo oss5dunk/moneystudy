@@ -215,6 +215,37 @@ export const MyComposition = () => {
         height={1920}
         defaultProps={{ kicker: "쉬운 경제 60초", line1: "금리가 내려가려면", line2: "필요한 조건", art: "productivity", tagline: "물가 · 지출 · 생산성" }}
       />
+      {[1, 2].map((n) => (
+        <Composition
+          key={`reel-23-${n}`}
+          id={`Reel-2026-10-23-00${n}`}
+          component={Reel}
+          durationInFrames={1500}
+          fps={30}
+          width={1080}
+          height={1920}
+          calculateMetadata={calculateMetadata}
+          defaultProps={{ file: `2026-10-23-00${n}.json`, timeline: null }}
+        />
+      ))}
+      <Composition
+        id="Thumb-2026-10-23-001"
+        component={Thumbnail}
+        durationInFrames={150}
+        fps={30}
+        width={1080}
+        height={1920}
+        defaultProps={{ kicker: "쉬운 경제 60초", line1: "배당금 받고 팔면", line2: "공짜 돈일까?", art: "divrate", tagline: "시가배당률 · 배당락" }}
+      />
+      <Composition
+        id="Thumb-2026-10-23-002"
+        component={Thumbnail}
+        durationInFrames={150}
+        fps={30}
+        width={1080}
+        height={1920}
+        defaultProps={{ kicker: "쉬운 경제 60초", line1: "배당 세금 폭탄", line2: "이렇게 피해요", art: "taxcut", tagline: "분리과세 · 우선주" }}
+      />
     </>
   );
 };
