@@ -1,4 +1,5 @@
 import { CalculateMetadataFunction, Composition, staticFile } from "remotion";
+import { Doodle, DoodleThumb, DoodleTimeline } from "./Doodle";
 import { Reel } from "./Reel";
 import { Thumbnail } from "./Thumbnail";
 import type { Timeline } from "./types";
@@ -20,9 +21,91 @@ const calculateMetadata: CalculateMetadataFunction<Props> = async ({ props }) =>
   };
 };
 
+const calculateDoodle: CalculateMetadataFunction<{ readonly file: string; readonly timeline: DoodleTimeline | null }> = async ({ props }) => {
+  const res = await fetch(staticFile(props.file));
+  const timeline = (await res.json()) as DoodleTimeline;
+  return { durationInFrames: timeline.frames, fps: timeline.fps, props: { ...props, timeline } };
+};
+
 export const MyComposition = () => {
   return (
     <>
+      {["2026-10-23-001", "2026-10-23-002", "2026-10-31-001", "2026-11-06-001", "2026-11-06-002", "2026-11-06-003", "2026-11-06-004"].map((name) => (
+        <Composition
+          key={name}
+          id={`Doodle-${name}`}
+          component={Doodle}
+          durationInFrames={1500}
+          fps={30}
+          width={1080}
+          height={1920}
+          calculateMetadata={calculateDoodle}
+          defaultProps={{ file: `${name}.json`, timeline: null }}
+        />
+      ))}
+      <Composition
+        id="DThumb-2026-10-23-001"
+        component={DoodleThumb}
+        durationInFrames={30}
+        fps={30}
+        width={1080}
+        height={1920}
+        defaultProps={{ kicker: "쉬운 경제 60초", line1: "배당금 받고 팔면", line2: "공짜 돈일까?", props: ["coinstack", "question"], pose: "shrug" as const, tagline: "시가배당률 · 배당락" }}
+      />
+      <Composition
+        id="DThumb-2026-10-23-002"
+        component={DoodleThumb}
+        durationInFrames={30}
+        fps={30}
+        width={1080}
+        height={1920}
+        defaultProps={{ kicker: "쉬운 경제 60초", line1: "배당 세금 폭탄", line2: "이렇게 피해요", props: ["T:50%:red", "arrowright", "T:14%:blue"], pose: "point" as const, tagline: "분리과세 · 우선주" }}
+      />
+      <Composition
+        id="DThumb-2026-10-31-001"
+        component={DoodleThumb}
+        durationInFrames={30}
+        fps={30}
+        width={1080}
+        height={1920}
+        defaultProps={{ kicker: "쉬운 경제 60초", line1: "부자 되는 공식", line2: "3가지만 기억!", props: ["bill", "chartup", "calendar"], pose: "point" as const, tagline: "투자금액 · 수익률 · 복리" }}
+      />
+      <Composition
+        id="DThumb-2026-11-06-001"
+        component={DoodleThumb}
+        durationInFrames={30}
+        fps={30}
+        width={1080}
+        height={1920}
+        defaultProps={{ kicker: "쉬운 경제 60초", line1: "차가운 이성", line2: "뜨거운 가슴", props: ["scale", "coin", "people"], pose: "point" as const, tagline: "기업의 사회적 책임" }}
+      />
+      <Composition
+        id="DThumb-2026-11-06-002"
+        component={DoodleThumb}
+        durationInFrames={30}
+        fps={30}
+        width={1080}
+        height={1920}
+        defaultProps={{ kicker: "쉬운 경제 60초", line1: "한국만 돈이", line2: "인생 1위?", props: ["moneybag", "question", "people"], pose: "point" as const, tagline: "17개국 설문 결과" }}
+      />
+      <Composition
+        id="DThumb-2026-11-06-003"
+        component={DoodleThumb}
+        durationInFrames={30}
+        fps={30}
+        width={1080}
+        height={1920}
+        defaultProps={{ kicker: "쉬운 경제 60초", line1: "ROE와 PER", line2: "딱 두 개면 끝", props: ["T:ROE:blue", "plus", "T:PER:blue"], pose: "point" as const, tagline: "주식 기초 지표" }}
+      />
+      <Composition
+        id="DThumb-2026-11-06-004"
+        component={DoodleThumb}
+        durationInFrames={30}
+        fps={30}
+        width={1080}
+        height={1920}
+        defaultProps={{ kicker: "쉬운 경제 60초", line1: "싼 주식의", line2: "함정 PBR", props: ["T:PBR:blue", "arrowdown", "question"], pose: "point" as const, tagline: "주주환원 체크" }}
+      />
       <Composition
         id="Reel-2026-10-11-001"
         component={Reel}

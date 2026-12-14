@@ -1,0 +1,167 @@
+{
+ "title": "배당금 받고 바로 팔면 공짜 돈일까?",
+ "scenes": [
+  {
+   "beats": [
+    {
+     "text": "배당금만 받고\n주식을 팔면",
+     "props": [
+      "stock",
+      "arrowright",
+      "coinstack"
+     ],
+     "pose": "point"
+    },
+    {
+     "text": "공짜 돈 얻는 걸까요?",
+     "props": [
+      "question",
+      "bill"
+     ],
+     "pose": "shrug"
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "기업은 장사하고\n남은 돈을",
+     "props": [
+      "shop",
+      "arrowright",
+      "coinstack"
+     ],
+     "pose": "point"
+    },
+    {
+     "text": "주주에게 나눠 줘요.",
+     "props": [
+      "building",
+      "arrowright",
+      "people"
+     ],
+     "pose": "point"
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "배당은 금액보다",
+     "props": [
+      "bill"
+     ],
+     "pose": "pocket"
+    },
+    {
+     "text": "주가 대비 비율이\n중요해요.",
+     "props": [
+      "T:배당금",
+      "T:÷",
+      "T:주가"
+     ],
+     "pose": "point"
+    },
+    {
+     "text": "예를 들어\n26만 원짜리 주식이",
+     "props": [
+      "stock",
+      "T:26만 원"
+     ],
+     "pose": "point",
+     "say": "예를 들어 이십육만 원짜리 주식이"
+    },
+    {
+     "text": "4,600원을 배당하면",
+     "props": [
+      "coinstack",
+      "T:4,600원"
+     ],
+     "pose": "point",
+     "say": "사천육백 원을 배당하면,"
+    },
+    {
+     "text": "수익률은\n약 1.8%예요.",
+     "props": [
+      "T:1.8%:red"
+     ],
+     "pose": "think",
+     "say": "수익률은 약 일점팔 퍼센트예요."
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "배당을 받으려면",
+     "props": [
+      "calendar"
+     ],
+     "pose": "point"
+    },
+    {
+     "text": "기준일까지\n주식을 사야 해요.",
+     "props": [
+      "calendar",
+      "arrowright",
+      "stock"
+     ],
+     "pose": "point"
+    },
+    {
+     "text": "그런데 배당을 주고 나면,",
+     "props": [
+      "building",
+      "arrowright",
+      "coinstack"
+     ],
+     "pose": "point"
+    },
+    {
+     "text": "회사 돈이\n나간 만큼",
+     "props": [
+      "building",
+      "arrowdown"
+     ],
+     "pose": "pocket"
+    },
+    {
+     "text": "주가가 떨어지는\n배당락이 생겨요.",
+     "props": [
+      "chartdown",
+      "T:배당락:red"
+     ],
+     "pose": "point"
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "배당만 받고 팔면",
+     "props": [
+      "coinstack",
+      "arrowright",
+      "stock"
+     ],
+     "pose": "point"
+    },
+    {
+     "text": "주가 하락으로\n손해 볼 수 있어요.",
+     "props": [
+      "chartdown"
+     ],
+     "pose": "shrug"
+    },
+    {
+     "text": "배당락과 기업 가치를\n함께 확인하세요.",
+     "props": [
+      "scale",
+      "check"
+     ],
+     "pose": "point"
+    }
+   ]
+  }
+ ]
+}
