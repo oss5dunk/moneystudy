@@ -1,4 +1,5 @@
 name: publish-reel
+# (re-registered under oss5dunk/moneystudy)
 
 # Posts the next queued reel (draft release `reel-*`) to Instagram once a day.
 # Posts one reel every 24 hours (not at a fixed clock time). The schedule just polls every
