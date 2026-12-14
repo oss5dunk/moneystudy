@@ -18,7 +18,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from publish_reel import GRAPH, call, find_env, load_env  # noqa: E402
 
 KST = timezone(timedelta(hours=9))
-REPO = "we2share55-lang/moneystudy"
+REPO = "oss5dunk/moneystudy"
 
 
 def gh_json(*args):
