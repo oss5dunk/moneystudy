@@ -1,0 +1,135 @@
+{
+ "title": "차가운 이성, 뜨거운 가슴",
+ "scenes": [
+  {
+   "beats": [
+    {
+     "text": "돈만 많이 벌면\n성공한 기업일까요?",
+     "props": [
+      "moneybag",
+      "question"
+     ],
+     "pose": "think"
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "경제학자 마셜은",
+     "props": [
+      "people"
+     ],
+     "pose": "point"
+    },
+    {
+     "text": "차가운 이성과\n뜨거운 가슴을",
+     "props": [
+      "scale"
+     ],
+     "pose": "shrug"
+    },
+    {
+     "text": "강조했어요.",
+     "props": [
+      "check"
+     ],
+     "pose": "point"
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "경제는 숫자가 아니라",
+     "props": [
+      "bars"
+     ],
+     "pose": "pocket"
+    },
+    {
+     "text": "사회적 합의이기\n때문이에요.",
+     "props": [
+      "people",
+      "document"
+     ],
+     "pose": "point"
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "영상 속 사례, 아마존은",
+     "props": [
+      "shop"
+     ],
+     "pose": "point"
+    },
+    {
+     "text": "물건값을 낮춰\n소비자를 도왔다고\n주장했어요.",
+     "props": [
+      "bill",
+      "arrowdown"
+     ],
+     "pose": "shrug"
+    },
+    {
+     "text": "하지만 소상공인과\n근로자엔 피해를 줬고",
+     "props": [
+      "people",
+      "arrowdown"
+     ],
+     "pose": "shrug"
+    },
+    {
+     "text": "독점 조사를\n받게 됐죠.",
+     "props": [
+      "document",
+      "question"
+     ],
+     "pose": "think"
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "기업도 사회의\n일원이에요.",
+     "props": [
+      "building",
+      "people"
+     ],
+     "pose": "point"
+    },
+    {
+     "text": "이윤을 넘어\n구성원을 배려하는\n책임이 필요해요.",
+     "props": [
+      "scale",
+      "check"
+     ],
+     "pose": "point"
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "숫자에 갇히지 않는\n따뜻한 가슴,",
+     "props": [
+      "coin",
+      "plus"
+     ],
+     "pose": "point"
+    },
+    {
+     "text": "저장해 두세요!",
+     "props": [
+      "check"
+     ],
+     "pose": "point"
+    }
+   ]
+  }
+ ]
+}

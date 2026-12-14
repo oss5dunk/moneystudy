@@ -1,0 +1,138 @@
+{
+ "title": "부자가 되는 공식",
+ "scenes": [
+  {
+   "beats": [
+    {
+     "text": "단타로 돈을 좀 벌어도",
+     "props": [
+      "coin",
+      "arrowup"
+     ],
+     "pose": "point"
+    },
+    {
+     "text": "왜 부자가 되기 어려울까요?",
+     "props": [
+      "question",
+      "moneybag"
+     ],
+     "pose": "shrug"
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "영상에서는 미래의 부가\n세 가지로 정해진대요.",
+     "props": [
+      "T:3가지:red"
+     ],
+     "pose": "point",
+     "say": "영상에서는 미래의 부가 세 가지로 정해진대요."
+    },
+    {
+     "text": "투자금액,",
+     "props": [
+      "bill"
+     ],
+     "pose": "point"
+    },
+    {
+     "text": "수익률,",
+     "props": [
+      "chartup"
+     ],
+     "pose": "point"
+    },
+    {
+     "text": "그리고 투자 기간의\n복리예요.",
+     "props": [
+      "calendar",
+      "T:복리:blue"
+     ],
+     "pose": "point"
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "복리는 이자에도\n이자가 붙는 거예요.",
+     "props": [
+      "coin",
+      "plus",
+      "coin"
+     ],
+     "pose": "point"
+    },
+    {
+     "text": "예를 들어 100만 원이\n연 7%로 10년이면",
+     "props": [
+      "bill",
+      "calendar"
+     ],
+     "pose": "point",
+     "say": "예를 들어 백만 원이 연 칠 퍼센트로 십 년이면"
+    },
+    {
+     "text": "약 2배가 돼요.\n(가정한 숫자예요)",
+     "props": [
+      "T:약 2배:red"
+     ],
+     "pose": "think",
+     "say": "약 두 배가 돼요. 가정한 숫자예요."
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "투자금액은 월급의\n30%를 꾸준히 채우래요.",
+     "props": [
+      "T:월급의 30%",
+      "piggy"
+     ],
+     "pose": "point",
+     "say": "투자금액은 월급의 삼십 퍼센트를 꾸준히 채우래요."
+    },
+    {
+     "text": "단타로 한 번 크게 실수하면",
+     "props": [
+      "chartdown"
+     ],
+     "pose": "pocket"
+    },
+    {
+     "text": "오래 쌓은 부가\n날아갈 수 있대요.",
+     "props": [
+      "moneybag",
+      "arrowdown"
+     ],
+     "pose": "shrug"
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "결국 부는 금액, 수익률,\n시간이 함께 만들어요.",
+     "props": [
+      "bill",
+      "chartup",
+      "calendar"
+     ],
+     "pose": "point"
+    },
+    {
+     "text": "투자는 원금 손실 위험이 있어요.\n내 상황에 맞게 판단하세요.",
+     "props": [
+      "scale",
+      "check"
+     ],
+     "pose": "point"
+    }
+   ]
+  }
+ ]
+}

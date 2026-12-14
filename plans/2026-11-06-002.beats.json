@@ -1,0 +1,124 @@
+{
+ "title": "한국인이 돈을 1위로 꼽았다",
+ "scenes": [
+  {
+   "beats": [
+    {
+     "text": "인생에서 가장\n중요한 건 뭘까요?",
+     "props": [
+      "question"
+     ],
+     "pose": "think"
+    },
+    {
+     "text": "전 세계에\n물어봤어요.",
+     "props": [
+      "people"
+     ],
+     "pose": "point"
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "17개 나라 중",
+     "props": [
+      "people"
+     ],
+     "pose": "point",
+     "say": "열일곱 개 나라 중"
+    },
+    {
+     "text": "14개 나라는\n가족을 꼽았어요.",
+     "props": [
+      "people",
+      "check"
+     ],
+     "pose": "point",
+     "say": "열네 개 나라는 가족을 꼽았어요."
+    },
+    {
+     "text": "그런데 한국은 유일하게\n돈과 풍요가 1위!",
+     "props": [
+      "moneybag",
+      "T:1위:red"
+     ],
+     "pose": "shrug",
+     "say": "그런데 한국은 유일하게 돈과 풍요가 일 위!"
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "빠른 경제 성장을\n거치며",
+     "props": [
+      "chartup"
+     ],
+     "pose": "point"
+    },
+    {
+     "text": "차가운 이성만\n앞세웠고",
+     "props": [
+      "bars"
+     ],
+     "pose": "shrug"
+    },
+    {
+     "text": "남을 배려하는\n가슴은 잊었어요.",
+     "props": [
+      "people",
+      "question"
+     ],
+     "pose": "think"
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "성장이 느려진 시대엔",
+     "props": [
+      "chartdown"
+     ],
+     "pose": "pocket"
+    },
+    {
+     "text": "갈등이 늘어나요.",
+     "props": [
+      "separate"
+     ],
+     "pose": "shrug"
+    },
+    {
+     "text": "이제는 타인을\n존중하는 가슴이\n더 중요해져요.",
+     "props": [
+      "people",
+      "check"
+     ],
+     "pose": "point"
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "숫자와 함께\n온기도 나눠 보세요.",
+     "props": [
+      "coin",
+      "plus"
+     ],
+     "pose": "point"
+    },
+    {
+     "text": "저장해 두세요!",
+     "props": [
+      "check"
+     ],
+     "pose": "point"
+    }
+   ]
+  }
+ ]
+}

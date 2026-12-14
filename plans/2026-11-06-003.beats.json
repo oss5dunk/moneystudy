@@ -1,0 +1,157 @@
+{
+ "title": "ROE와 PER 쉽게 정리",
+ "scenes": [
+  {
+   "beats": [
+    {
+     "text": "주식 용어가 어려우신가요?",
+     "props": [
+      "question"
+     ],
+     "pose": "think"
+    },
+    {
+     "text": "딱 두 가지만\n알면 돼요.",
+     "props": [
+      "check"
+     ],
+     "pose": "point"
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "첫째, ROE.",
+     "props": [
+      "T:ROE:blue"
+     ],
+     "pose": "point",
+     "say": "첫째, 알오이."
+    },
+    {
+     "text": "자본 대비\n이익률이에요.",
+     "props": [
+      "coin",
+      "arrowright",
+      "bill"
+     ],
+     "pose": "point"
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "100만 원으로\n치킨집을 차려",
+     "props": [
+      "shop",
+      "T:100만"
+     ],
+     "pose": "point",
+     "say": "백만 원으로 치킨집을 차려"
+    },
+    {
+     "text": "10만 원을 벌면",
+     "props": [
+      "bill"
+     ],
+     "pose": "point",
+     "say": "십만 원을 벌면"
+    },
+    {
+     "text": "ROE는 10%예요.",
+     "props": [
+      "T:10%:red"
+     ],
+     "pose": "point",
+     "say": "알오이는 십 퍼센트예요."
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "ROE가 높을수록\n자본을 잘 쓰는 회사,",
+     "props": [
+      "arrowup",
+      "check"
+     ],
+     "pose": "point",
+     "say": "알오이가 높을수록 자본을 잘 쓰는 회사,"
+    },
+    {
+     "text": "은행 이자보다\n높아야 매력적이에요.",
+     "props": [
+      "piggy",
+      "scale"
+     ],
+     "pose": "shrug"
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "둘째, PER.",
+     "props": [
+      "T:PER:blue"
+     ],
+     "pose": "point",
+     "say": "둘째, 퍼."
+    },
+    {
+     "text": "1년에 10만 원 버는\n회사를 200만 원에\n산다면",
+     "props": [
+      "bill",
+      "arrowright",
+      "moneybag"
+     ],
+     "pose": "point",
+     "say": "일 년에 십만 원 버는 회사를 이백만 원에 산다면"
+    },
+    {
+     "text": "20년 치 이익,\nPER 20배예요.",
+     "props": [
+      "calendar",
+      "T:20배:red"
+     ],
+     "pose": "point",
+     "say": "이십 년 치 이익, 퍼 이십 배예요."
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "성장주는 미래 이익을\n기대해서",
+     "props": [
+      "chartup"
+     ],
+     "pose": "point"
+    },
+    {
+     "text": "PER이 높기도 해요.",
+     "props": [
+      "T:PER:blue",
+      "arrowup"
+     ],
+     "pose": "point",
+     "say": "퍼가 높기도 해요."
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "얼마나 벌고\n몇 년 치 이익으로\n사는지 체크!",
+     "props": [
+      "check",
+      "calendar"
+     ],
+     "pose": "point"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,159 @@
+{
+ "title": "배당금 세금 폭탄 피하는 절세 꿀팁",
+ "scenes": [
+  {
+   "beats": [
+    {
+     "text": "배당금을 많이\n받으면",
+     "props": [
+      "moneybag"
+     ],
+     "pose": "point"
+    },
+    {
+     "text": "세금을 절반 가까이\n낸다는 사실,",
+     "props": [
+      "bill",
+      "T:50%:red"
+     ],
+     "pose": "shrug"
+    },
+    {
+     "text": "알고 계셨나요?",
+     "props": [
+      "question"
+     ],
+     "pose": "think"
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "이자와 배당 소득을\n합해",
+     "props": [
+      "coin",
+      "plus",
+      "bill"
+     ],
+     "pose": "point"
+    },
+    {
+     "text": "2천만 원이\n넘으면",
+     "props": [
+      "T:2천만 원",
+      "arrowup"
+     ],
+     "pose": "point",
+     "say": "이천만 원이 넘으면"
+    },
+    {
+     "text": "종합소득세 대상이\n돼요.",
+     "props": [
+      "document"
+     ],
+     "pose": "point"
+    },
+    {
+     "text": "소득이 많으면 지방세 포함\n최대 50%까지 냈어요.",
+     "props": [
+      "bill",
+      "arrowright",
+      "T:50%:red"
+     ],
+     "pose": "shrug",
+     "say": "소득이 많으면 지방세 포함 최대 오십 퍼센트까지 냈어요."
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "하지만 새 정책으로",
+     "props": [
+      "T:NEW:red"
+     ],
+     "pose": "point"
+    },
+    {
+     "text": "고배당주는\n분리과세를 해줘요.",
+     "props": [
+      "stock",
+      "T:분리과세:blue"
+     ],
+     "pose": "point"
+    },
+    {
+     "text": "다른 소득과 묶지 않고\n따로 세금을 매겨요.",
+     "props": [
+      "separate"
+     ],
+     "pose": "pocket"
+    },
+    {
+     "text": "세율은 14%에서\n30%까지만 적용돼요.",
+     "props": [
+      "T:14~30%",
+      "arrowdown"
+     ],
+     "pose": "point",
+     "say": "세율도 구간에 따라 십사 퍼센트에서 삼십 퍼센트까지만 적용돼요."
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "배당을 더 받고 싶다면",
+     "props": [
+      "coinstack",
+      "arrowup"
+     ],
+     "pose": "point"
+    },
+    {
+     "text": "우선주도 있어요.",
+     "props": [
+      "stock",
+      "T:우:blue"
+     ],
+     "pose": "point"
+    },
+    {
+     "text": "삼성전자우 같은\n우선주는",
+     "props": [
+      "stock"
+     ],
+     "pose": "pocket"
+    },
+    {
+     "text": "보통주보다 배당을\n조금 더 주는 경우가\n많아요.",
+     "props": [
+      "bars"
+     ],
+     "pose": "point"
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "낮아진 세율 혜택을\n활용해서",
+     "props": [
+      "arrowdown",
+      "T:세율"
+     ],
+     "pose": "point"
+    },
+    {
+     "text": "장기 배당 투자 계획을\n세워 보세요.",
+     "props": [
+      "piggy",
+      "calendar"
+     ],
+     "pose": "point"
+    }
+   ]
+  }
+ ]
+}

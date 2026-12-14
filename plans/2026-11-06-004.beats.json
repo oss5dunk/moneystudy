@@ -1,0 +1,130 @@
+{
+ "title": "저PBR의 함정과 주주환원",
+ "scenes": [
+  {
+   "beats": [
+    {
+     "text": "주가가 싸다고\n무작정 사면",
+     "props": [
+      "stock",
+      "arrowdown"
+     ],
+     "pose": "point"
+    },
+    {
+     "text": "물릴 수 있어요.",
+     "props": [
+      "question"
+     ],
+     "pose": "think"
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "PBR은 자본 대비\n시가총액 비율,",
+     "props": [
+      "T:PBR:blue"
+     ],
+     "pose": "point",
+     "say": "피비알은 자본 대비 시가총액 비율,"
+    },
+    {
+     "text": "자본 100만 원,\n시총 200만 원이면\n2배예요.",
+     "props": [
+      "building",
+      "T:2배:red"
+     ],
+     "pose": "point",
+     "say": "자본 백만 원, 시총 이백만 원이면 이 배예요."
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "PBR이 1 미만이면\n싸 보이지만",
+     "props": [
+      "arrowdown",
+      "stock"
+     ],
+     "pose": "point",
+     "say": "피비알이 일 미만이면 싸 보이지만"
+    },
+    {
+     "text": "돈만 쌓아 두고\n못 버는 경우가 많아요.",
+     "props": [
+      "coinstack",
+      "question"
+     ],
+     "pose": "shrug"
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "100만 원으로\n10만 원 벌던 회사가",
+     "props": [
+      "bill"
+     ],
+     "pose": "point",
+     "say": "백만 원으로 십만 원 벌던 회사가"
+    },
+    {
+     "text": "자본이 200만 원이 돼도\n10만 원만 벌면",
+     "props": [
+      "coinstack",
+      "bill"
+     ],
+     "pose": "point",
+     "say": "자본이 이백만 원이 돼도 십만 원만 벌면"
+    },
+    {
+     "text": "ROE가 반토막!",
+     "props": [
+      "T:ROE:blue",
+      "arrowdown"
+     ],
+     "pose": "shrug",
+     "say": "알오이가 반토막!"
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "그래서 배당, 소각 같은\n주주환원이 중요해요.",
+     "props": [
+      "coin",
+      "separate"
+     ],
+     "pose": "point"
+    },
+    {
+     "text": "자본을 줄이면\nROE가 올라가요.",
+     "props": [
+      "arrowup",
+      "check"
+     ],
+     "pose": "point",
+     "say": "자본을 줄이면 알오이가 올라가요."
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "저PBR 주식은\n주주환원 의지부터!",
+     "props": [
+      "check",
+      "scale"
+     ],
+     "pose": "point",
+     "say": "저피비알 주식은 주주환원 의지부터!"
+    }
+   ]
+  }
+ ]
+}
