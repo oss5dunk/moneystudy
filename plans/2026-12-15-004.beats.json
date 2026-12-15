@@ -1,0 +1,110 @@
+{
+ "title": "기준금리 실질금리 BP 용어 정리",
+ "scenes": [
+  {
+   "beats": [
+    {
+     "text": "뉴스에서 자주 듣는\n기준금리, 실질금리,",
+     "props": [
+      "question",
+      "T:금리:blue"
+     ],
+     "pose": "think"
+    },
+    {
+     "text": "그리고 비피.",
+     "props": [
+      "T:BP:red"
+     ],
+     "pose": "point",
+     "say": "그리고 비피."
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "기준금리는\n연준이나 한국은행이\n정하는 정책 금리예요.",
+     "props": [
+      "building",
+      "T:기준금리:blue"
+     ],
+     "pose": "point"
+    },
+    {
+     "text": "경기와 물가를\n조절하려고요.",
+     "props": [
+      "scale",
+      "bill"
+     ],
+     "pose": "point"
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "실질금리는\n금리에서 물가상승률을\n뺀 값이에요.",
+     "props": [
+      "T:3%",
+      "T:2%",
+      "T:1%:red"
+     ],
+     "pose": "point",
+     "say": "실질금리는 금리에서 물가상승률을 뺀 값이에요."
+    },
+    {
+     "text": "3% 빼기 2%,\n실질금리는 1%.",
+     "props": [
+      "T:3%",
+      "T:2%",
+      "T:1%:red"
+     ],
+     "pose": "point",
+     "say": "삼 퍼센트 빼기 이 퍼센트, 실질금리는 일 퍼센트."
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "BP는 금리 단위예요.",
+     "props": [
+      "T:BP:red"
+     ],
+     "pose": "point",
+     "say": "비피는 금리 단위예요."
+    },
+    {
+     "text": "1BP는 0.01%,\n25BP 인상이면\n0.25%p 올린 거예요.",
+     "props": [
+      "T:25BP:red",
+      "arrowup"
+     ],
+     "pose": "point",
+     "say": "일 비피는 영점영일 퍼센트, 이십오 비피 인상이면 영점이오 퍼센트포인트 올린 거예요."
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "100BP가 1%.",
+     "props": [
+      "T:100BP:blue",
+      "T:1%:red"
+     ],
+     "pose": "point",
+     "say": "백 비피가 일 퍼센트."
+    },
+    {
+     "text": "이것만 알아도\n뉴스가 쉬워져요.",
+     "props": [
+      "check"
+     ],
+     "pose": "pocket"
+    }
+   ]
+  }
+ ]
+}

@@ -3,6 +3,14 @@
 
   python scripts/export_doodle.py plans/2026-10-23-001.beats.json --name 2026-10-23-001
 
+2026-12 update (clean sentence endings + continuous BGM):
+  * Every scene is generated with a short dummy word appended (" 네."). The TTS stops abruptly on
+    its last sound, which used to clip the final "-니다/-요"; now the real ending decays naturally
+    into silence and the scene is cut inside that silence, dropping the dummy.
+  * Scenes are joined one after another (no overlapping fade), so no ending is ever faded away.
+  * A bright synthesized BGM bed (make_bgm.py) runs continuously under the whole video (fades only
+    at the very start/end), so there is no "gap" feeling at sentence ends.
+
 Differences from the old export_remotion.py (which made the narration sound choppy):
   * TTS runs once per *scene* (1-3 sentences together), so intonation flows across sentences.
   * Scenes are cross-faded; no digital silence is inserted, so the ambience the voice clone
@@ -22,11 +30,14 @@ import numpy as np
 SKILL = Path.home() / ".claude" / "skills" / "youtube-to-reels"
 sys.path.insert(0, str(SKILL / "scripts"))
 import make_reel as mr  # noqa: E402
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 REPO = Path(__file__).resolve().parent.parent
 FPS = mr.FPS
 SR = mr.SR
-LEAD, TAIL, XFADE = 0.3, 0.7, 0.22
+LEAD, TAIL, GAP = 0.3, 1.2, 0.10
+DUMMY = " 네."
+BGM_DB = -21  # BGM level relative to the narration RMS
 
 
 def say_of(b):
@@ -53,6 +64,38 @@ def snap(a, t, rad=0.28):
     return bt
 
 
+def cut_at_ending(w):
+    """Drop the dummy word: cut inside the silence between the real ending and the dummy."""
+    win = int(0.01 * SR)
+    n = len(w) // win
+    e = np.array([np.sqrt(np.mean(w[i * win:(i + 1) * win] ** 2)) for i in range(n)])
+    e = np.convolve(e, [1 / 3] * 3, mode="same")   # the voice clone carries a noise floor up to ~0.015
+    TH = 0.03
+    i = n - 1
+    while i >= 0 and e[i] <= TH:         # silence at the very end of the file
+        i -= 1
+    k = i
+    while k >= 0 and e[k] > TH:          # voiced run = the dummy word
+        k -= 1
+    run = i - k
+    j = k
+    while j >= 0 and e[j] <= TH:         # silence between the real ending and the dummy
+        j -= 1
+    gap = k - j                           # windows of silence
+    if 8 <= run <= 130 and gap >= 12:
+        cut = (j + 1) * win + min(int(0.28 * SR), int(gap * win * 0.7))
+        out = w[:cut].copy()
+        fo = min(len(out), int(0.05 * SR))
+        out[-fo:] *= np.linspace(1, 0, fo, dtype=np.float32)
+        return out, f"clean cut, gap {gap * 10} ms, dummy {run * 10} ms"
+    # fallback: keep everything, long soft tail
+    end = np.where(np.abs(w) > 0.012)[0]
+    out = w[: min(len(w), (end[-1] if len(end) else len(w)) + int(0.40 * SR))].copy()
+    fo = min(len(out), int(0.18 * SR))
+    out[-fo:] *= np.linspace(1, 0, fo, dtype=np.float32)
+    return out, "FALLBACK (no dummy gap found)"
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("beats")
@@ -64,34 +107,22 @@ def main():
     cache = Path(a.cache)
     items = []
     for si, sc in enumerate(plan["scenes"]):
-        text = " ".join(mr.tts_text(say_of(b)) for b in sc["beats"])
+        text = " ".join(mr.tts_text(say_of(b)) for b in sc["beats"]) + DUMMY
         sc["_say"] = text
         sc["_id"] = mr.sent_id("dd", si, 0, text)
         items.append((sc["_id"], text))
     mr.run_tts(items, str(cache), str(SKILL / "assets" / "ref_voice.wav"), str(SKILL / "assets" / "ref_voice.txt"))
 
-    xf = int(XFADE * SR)
     track = np.zeros(int(LEAD * SR), dtype=np.float32)
     beats = []
     for sc in plan["scenes"]:
         w = mr.read_wav(str(cache / (sc["_id"] + ".wav")))[0]
         idx = np.where(np.abs(w) > 0.012)[0]
         w = w[max(0, idx[0] - int(0.03 * SR)):] if len(idx) else w
-        # soft tail: keep the natural decay, fade it instead of chopping to silence
-        end = np.where(np.abs(w) > 0.03)[0]
-        w = w[: min(len(w), (end[-1] if len(end) else len(w)) + int(0.25 * SR))]
-        fo = min(len(w), xf)
-        w[-fo:] *= np.linspace(1, 0, fo, dtype=np.float32)
+        w, how = cut_at_ending(w)
+        print(f"  scene {sc['_id']}: {len(w) / SR:.2f}s ({how})")
         t0 = len(track) / SR
-        if len(track) > xf:
-            # overlap: previous tail (already faded) + this scene's head (faded in)
-            head = min(len(w), xf)
-            w[:head] *= np.linspace(0, 1, head, dtype=np.float32)
-            t0 = (len(track) - xf) / SR
-            track = np.concatenate([track, np.zeros(len(w) - xf, dtype=np.float32)])
-            track[len(track) - len(w):] += w
-        else:
-            track = np.concatenate([track, w])
+        track = np.concatenate([track, w, np.zeros(int(GAP * SR), dtype=np.float32)])
         dur = len(w) / SR
         ws = np.array([weight(say_of(b)) for b in sc["beats"]])
         edges = np.concatenate([[0], np.cumsum(ws)]) / ws.sum() * (dur - 0.1)
@@ -120,8 +151,25 @@ def main():
     pub = REPO / "public"
     raw = cache / f"{a.name}_raw.wav"
     mr.write_wav(str(raw), track)
+    voice = cache / f"{a.name}_voice.wav"
     subprocess.run([mr.ffmpeg_exe(), "-y", "-loglevel", "error", "-i", str(raw), "-af", "loudnorm=I=-16:TP=-1.5:LRA=11",
-                    "-ar", "48000", "-ac", "1", str(pub / f"{a.name}.wav")], check=True)
+                    "-ar", "48000", "-ac", "1", str(voice)], check=True)
+    # continuous BGM under the whole video
+    import make_bgm
+    v48 = np.frombuffer(subprocess.run([mr.ffmpeg_exe(), "-loglevel", "error", "-i", str(voice), "-f", "f32le", "-ac", "1", "-ar", "48000", "-"],
+                                       capture_output=True, check=True).stdout, dtype=np.float32)
+    speech = v48[np.abs(v48) > 0.02]
+    vrms = float(np.sqrt(np.mean(speech ** 2))) if len(speech) else 0.1
+    bgm = make_bgm.build(len(v48) / 48000 + 1)[: len(v48)]
+    bgm = bgm / max(1e-6, float(np.sqrt(np.mean(bgm ** 2)))) * vrms * 10 ** (BGM_DB / 20)
+    fi, fo = int(0.8 * 48000), int(1.6 * 48000)
+    bgm[:fi] *= np.linspace(0, 1, fi, dtype=np.float32)
+    bgm[-fo:] *= np.linspace(1, 0, fo, dtype=np.float32)
+    mix = v48 + bgm
+    pk = float(np.abs(mix).max())
+    if pk > 0.95:
+        mix *= 0.95 / pk
+    make_bgm.write(str(pub / f"{a.name}.wav"), mix)
     data = {"fps": FPS, "total": round(total, 3), "frames": n, "title": plan["title"], "audio": f"{a.name}.wav",
             "amp": [round(float(x), 2) for x in env], "beats": beats}
     (pub / f"{a.name}.json").write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")

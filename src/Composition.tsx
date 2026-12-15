@@ -30,7 +30,7 @@ const calculateDoodle: CalculateMetadataFunction<{ readonly file: string; readon
 export const MyComposition = () => {
   return (
     <>
-      {["2026-10-23-001", "2026-10-23-002", "2026-10-31-001", "2026-11-06-001", "2026-11-06-002", "2026-11-06-003", "2026-11-06-004"].map((name) => (
+      {["2026-10-23-001", "2026-10-23-002", "2026-10-31-001", "2026-11-06-001", "2026-11-06-002", "2026-11-06-003", "2026-11-06-004", "2026-12-15-001", "2026-12-15-002", "2026-12-15-003", "2026-12-15-004", "2026-12-15-005", "2026-12-15-006"].map((name) => (
         <Composition
           key={name}
           id={`Doodle-${name}`}
@@ -105,6 +105,60 @@ export const MyComposition = () => {
         width={1080}
         height={1920}
         defaultProps={{ kicker: "쉬운 경제 60초", line1: "싼 주식의", line2: "함정 PBR", props: ["T:PBR:blue", "arrowdown", "question"], pose: "point" as const, tagline: "주주환원 체크" }}
+      />
+      <Composition
+        id="DThumb-2026-12-15-001"
+        component={DoodleThumb}
+        durationInFrames={30}
+        fps={30}
+        width={1080}
+        height={1920}
+        defaultProps={{ kicker: "쉬운 경제 60초", line1: "채권이 뭐길래", line2: "금리의 기준일까?", props: ["T:채권:blue", "arrowup", "question"], pose: "think" as const, tagline: "미국 국채 10년물" }}
+      />
+      <Composition
+        id="DThumb-2026-12-15-002"
+        component={DoodleThumb}
+        durationInFrames={30}
+        fps={30}
+        width={1080}
+        height={1920}
+        defaultProps={{ kicker: "쉬운 경제 60초", line1: "금리는 왜", line2: "계속 오를까?", props: ["T:금리:red", "arrowup", "question"], pose: "think" as const, tagline: "물가 · 재정 적자" }}
+      />
+      <Composition
+        id="DThumb-2026-12-15-003"
+        component={DoodleThumb}
+        durationInFrames={30}
+        fps={30}
+        width={1080}
+        height={1920}
+        defaultProps={{ kicker: "쉬운 경제 60초", line1: "적힌 금리와", line2: "내 수익률은?", props: ["T:표면금리:blue", "question", "T:수익률:red"], pose: "shrug" as const, tagline: "채권 수익률의 원리" }}
+      />
+      <Composition
+        id="DThumb-2026-12-15-004"
+        component={DoodleThumb}
+        durationInFrames={30}
+        fps={30}
+        width={1080}
+        height={1920}
+        defaultProps={{ kicker: "쉬운 경제 60초", line1: "기준금리·실질금리", line2: "BP 한 번에 정리", props: ["T:BP:red", "check"], pose: "point" as const, tagline: "경제 뉴스 필수 용어" }}
+      />
+      <Composition
+        id="DThumb-2026-12-15-005"
+        component={DoodleThumb}
+        durationInFrames={30}
+        fps={30}
+        width={1080}
+        height={1920}
+        defaultProps={{ kicker: "쉬운 경제 60초", line1: "금리가 뒤집히면", line2: "경기 침체?", props: ["T:역전:red", "chartdown", "question"], pose: "think" as const, tagline: "장단기 금리 역전" }}
+      />
+      <Composition
+        id="DThumb-2026-12-15-006"
+        component={DoodleThumb}
+        durationInFrames={30}
+        fps={30}
+        width={1080}
+        height={1920}
+        defaultProps={{ kicker: "쉬운 경제 60초", line1: "금리가 오르면", line2: "채권값은 왜?", props: ["T:금리:red", "arrowup", "T:채권:blue", "arrowdown"], pose: "point" as const, tagline: "채권 ETF 기초" }}
       />
       <Composition
         id="Reel-2026-10-11-001"

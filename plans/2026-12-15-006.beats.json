@@ -1,0 +1,95 @@
+{
+ "title": "채권 가격과 금리의 비밀 및 ETF 투자법",
+ "scenes": [
+  {
+   "beats": [
+    {
+     "text": "금리와 채권 가격이\n반대로 움직이는 이유,",
+     "props": [
+      "T:금리:red",
+      "arrowup",
+      "T:채권:blue",
+      "arrowdown"
+     ],
+     "pose": "point"
+    },
+    {
+     "text": "헷갈리셨죠?",
+     "props": [
+      "question"
+     ],
+     "pose": "shrug"
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "새 채권 금리가\n더 높아지면",
+     "props": [
+      "document",
+      "arrowup"
+     ],
+     "pose": "point"
+    },
+    {
+     "text": "이자 적은 예전 채권은\n가격을 깎아야\n팔려요.",
+     "props": [
+      "document",
+      "arrowdown",
+      "bill"
+     ],
+     "pose": "point"
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "개별 채권 고르기가\n어렵다면",
+     "props": [
+      "question",
+      "document"
+     ],
+     "pose": "shrug"
+    },
+    {
+     "text": "채권 ETF를\n활용할 수도 있어요.",
+     "props": [
+      "T:ETF:blue",
+      "bars"
+     ],
+     "pose": "point",
+     "say": "채권 이티에프를 활용할 수도 있어요."
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "주식과 채권을 섞은\nETF로 위험을\n낮추는 방법도 있어요.",
+     "props": [
+      "stock",
+      "plus",
+      "document",
+      "scale"
+     ],
+     "pose": "point",
+     "say": "주식과 채권을 섞은 이티에프로 위험을 낮추는 방법도 있어요."
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "금리와 가격의 관계를\n알고 자산을\n나눠서 투자하세요.",
+     "props": [
+      "piggy",
+      "check"
+     ],
+     "pose": "pocket"
+    }
+   ]
+  }
+ ]
+}

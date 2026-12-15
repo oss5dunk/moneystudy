@@ -1,0 +1,100 @@
+{
+ "title": "표면금리와 실제 수익률의 차이",
+ "scenes": [
+  {
+   "beats": [
+    {
+     "text": "채권에 적힌 이자율과",
+     "props": [
+      "document",
+      "T:5%"
+     ],
+     "pose": "point"
+    },
+    {
+     "text": "내가 버는 수익률이\n다를 수 있어요.",
+     "props": [
+      "question",
+      "arrowright",
+      "moneybag"
+     ],
+     "pose": "shrug"
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "발행할 때 정해진\n이자율이 표면금리,",
+     "props": [
+      "document",
+      "T:표면금리:blue"
+     ],
+     "pose": "point"
+    },
+    {
+     "text": "만기까지 들고 있으면\n그대로 받아요.",
+     "props": [
+      "calendar",
+      "check"
+     ],
+     "pose": "point"
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "예를 들어 10만 원짜리\n채권을 8만 원에 사면",
+     "props": [
+      "T:10만",
+      "arrowright",
+      "T:8만:red"
+     ],
+     "pose": "point"
+    },
+    {
+     "text": "이자는 그대로 받아서\n수익률이 올라가요.",
+     "props": [
+      "bill",
+      "arrowup"
+     ],
+     "pose": "point"
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "중간에 사고팔 땐",
+     "props": [
+      "arrowright",
+      "scale"
+     ],
+     "pose": "think"
+    },
+    {
+     "text": "얼마에 사느냐에 따라\n수익률이 달라져요.",
+     "props": [
+      "coin",
+      "arrowup",
+      "arrowdown"
+     ],
+     "pose": "point"
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "만기까지 보유할지,\n얼마에 살지가\n수익률을 정해요.",
+     "props": [
+      "calendar",
+      "check"
+     ],
+     "pose": "point"
+    }
+   ]
+  }
+ ]
+}

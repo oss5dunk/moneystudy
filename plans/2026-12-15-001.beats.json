@@ -1,0 +1,106 @@
+{
+ "title": "채권 기초와 미국 국채가 기준인 이유",
+ "scenes": [
+  {
+   "beats": [
+    {
+     "text": "채권이라는 말,\n들어는 봤는데",
+     "props": [
+      "T:채권:blue",
+      "question"
+     ],
+     "pose": "think"
+    },
+    {
+     "text": "정확히 뭔지\n헷갈리셨죠?",
+     "props": [
+      "question"
+     ],
+     "pose": "shrug"
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "쉽게 말해 채권은\n돈을 빌려줬다는\n증서예요.",
+     "props": [
+      "document",
+      "coin"
+     ],
+     "pose": "point"
+    },
+    {
+     "text": "정부나 기업이\n투자자에게 팔아\n돈을 모아요.",
+     "props": [
+      "building",
+      "arrowright",
+      "people"
+     ],
+     "pose": "point"
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "빌려줬으니\n이자를 받죠.",
+     "props": [
+      "moneybag",
+      "arrowright",
+      "bill"
+     ],
+     "pose": "point"
+    },
+    {
+     "text": "이 이자율이\n채권 금리예요.",
+     "props": [
+      "T:금리:red",
+      "arrowup"
+     ],
+     "pose": "point"
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "미국 정부가 파는\n미국 국채 10년물은",
+     "props": [
+      "building",
+      "T:10년물:blue"
+     ],
+     "pose": "point",
+     "say": "미국 정부가 파는 미국 국채 십 년물은"
+    },
+    {
+     "text": "채권 시장의\n기준이에요.",
+     "props": [
+      "scale",
+      "check"
+     ],
+     "pose": "point"
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "기본 원리만 알아도",
+     "props": [
+      "check"
+     ],
+     "pose": "pocket"
+    },
+    {
+     "text": "경제 뉴스가\n훨씬 잘 보여요!",
+     "props": [
+      "chartup",
+      "bill"
+     ],
+     "pose": "point"
+    }
+   ]
+  }
+ ]
+}

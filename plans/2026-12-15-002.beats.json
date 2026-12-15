@@ -1,0 +1,110 @@
+{
+ "title": "미국 국채 금리가 오르는 진짜 이유",
+ "scenes": [
+  {
+   "beats": [
+    {
+     "text": "1%대였던\n미국 10년물 금리가",
+     "props": [
+      "T:1%",
+      "arrowright"
+     ],
+     "pose": "point",
+     "say": "일 퍼센트대였던 미국 십 년물 금리가"
+    },
+    {
+     "text": "5%까지\n올랐어요.",
+     "props": [
+      "T:5%:red",
+      "arrowup"
+     ],
+     "pose": "point",
+     "say": "오 퍼센트까지 올랐어요."
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "첫째, 물가 상승.",
+     "props": [
+      "T:물가:red",
+      "arrowup"
+     ],
+     "pose": "point"
+    },
+    {
+     "text": "물가가 연 3% 오르면\n이자도 그보다 높아야\n손해를 안 봐요.",
+     "props": [
+      "bill",
+      "arrowup",
+      "check"
+     ],
+     "pose": "point",
+     "say": "물가가 연 삼 퍼센트 오르면 이자도 그보다 높아야 손해를 안 봐요."
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "둘째, 재정 적자.",
+     "props": [
+      "building",
+      "T:적자:red"
+     ],
+     "pose": "point"
+    },
+    {
+     "text": "걷는 세금보다\n쓰는 돈이 많아서",
+     "props": [
+      "document",
+      "arrowdown"
+     ],
+     "pose": "shrug"
+    },
+    {
+     "text": "채권을 계속\n더 발행해요.",
+     "props": [
+      "document",
+      "plus",
+      "document"
+     ],
+     "pose": "point"
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "채권이 넘쳐나니",
+     "props": [
+      "coinstack",
+      "coinstack"
+     ],
+     "pose": "think"
+    },
+    {
+     "text": "투자자를 끌려면\n더 높은 금리를\n약속해야 해요.",
+     "props": [
+      "people",
+      "arrowup"
+     ],
+     "pose": "point"
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "물가와 채권 발행이\n늘면 국채 금리는\n오를 수밖에 없어요.",
+     "props": [
+      "chartup",
+      "arrowup"
+     ],
+     "pose": "point"
+    }
+   ]
+  }
+ ]
+}
