@@ -21,6 +21,8 @@
 
 ## 준비물
 
+> 다른 PC에서 작업하려면 **[SETUP-NEW-PC.md](SETUP-NEW-PC.md)** 와 `scripts/setup-new-pc.ps1` 을 보세요.
+
 - `youtube-skills` 저장소를 받아 `.\install-skills.ps1` 실행 (스킬이 `~/.claude/skills`에 설치됨)
 - Node 20+, 이 폴더에서 `npm i`, Remotion 스킬: `npx skills add remotion-dev/skills -g -a claude-code -y`
 - 환경변수 `GEMINI_API_KEY`
