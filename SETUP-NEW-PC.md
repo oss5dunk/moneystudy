@@ -97,4 +97,5 @@ python scripts\check_status.py                # 큐와 최근 게시 상태 (.en
 - **`gh repo clone`이 404**: 비공개 저장소는 `oss5dunk` 계정으로 로그인해야 보입니다(`gh auth status`).
 - **스크립트 실행이 막힘**: `-ExecutionPolicy Bypass`로 실행하세요.
 - **`GEMINI_API_KEY` 인식 안 됨**: 설정 후 터미널을 새로 열어야 합니다.
+- **Gemini 401 `API key not valid` (키는 맞는데)**: `google-genai`가 3.x면 안 됩니다. `python -m pip install "google-genai==2.29.0"`로 맞추세요(스크립트는 이 버전으로 검증됨).
 - **Gemini 503/429**: 서버 과부하(503)는 기다렸다 재시도, 한도 초과(429)는 다음 날(한국시간 오후 5시경 초기화)까지 대기하거나 모델을 바꿔 보세요.

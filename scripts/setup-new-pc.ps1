@@ -104,8 +104,9 @@ Run "copy Claude memory -> $MemoryDir (skip files that already exist)" {
 Run "remove $PrivateTmp" { Remove-Item -Recurse -Force $PrivateTmp }
 
 Step "7/8 Python packages and TTS environment"
-Run "pip install numpy pillow google-genai youtube-transcript-api imageio-ffmpeg yt-dlp faster-whisper" {
-    python -m pip install -U numpy pillow google-genai youtube-transcript-api imageio-ffmpeg yt-dlp faster-whisper
+# google-genai is pinned: 2.29.0 is the version the scripts were verified with (3.x rejected the AQ.* API key with 401)
+Run "pip install numpy pillow google-genai==2.29.0 youtube-transcript-api imageio-ffmpeg yt-dlp faster-whisper" {
+    python -m pip install -U numpy pillow "google-genai==2.29.0" youtube-transcript-api imageio-ffmpeg yt-dlp faster-whisper
 }
 if (-not $SkipTts) {
     Run "create TTS venv and install qwen-tts soundfile (large download; the model, ~6 GB, downloads on first use)" {
