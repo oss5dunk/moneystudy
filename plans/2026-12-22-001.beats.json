@@ -1,0 +1,135 @@
+{
+ "title": "내가 사면 떨어지는 진짜 이유",
+ "scenes": [
+  {
+   "beats": [
+    {
+     "text": "내가 사면 떨어지고\n내가 팔면 오르죠?",
+     "props": [
+      "question",
+      "chartdown"
+     ],
+     "pose": "shrug"
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "주식의 기본은\n싸게 사서\n비싸게 파는 거예요.",
+     "props": [
+      "stock",
+      "arrowup"
+     ],
+     "pose": "point"
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "말은 쉬운데,\n마음은 반대로\n움직여요.",
+     "props": [
+      "question",
+      "people"
+     ],
+     "pose": "think"
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "이천 원이던 주식이",
+     "props": [
+      "T:2,000원:blue"
+     ],
+     "pose": "point",
+     "say": "이천 원이던 주식이"
+    },
+    {
+     "text": "오천 원까지\n올랐다고 해 볼게요.",
+     "props": [
+      "T:5,000원:red",
+      "arrowup"
+     ],
+     "pose": "point",
+     "say": "오천 원까지 올랐다고 해 볼게요."
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "다들 좋다고 하면\n나만 놓칠까 봐\n덜컥 사게 돼요.",
+     "props": [
+      "people",
+      "coin"
+     ],
+     "pose": "shrug"
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "그런데 거기가\n꼭대기라면?",
+     "props": [
+      "question",
+      "chartup"
+     ],
+     "pose": "think"
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "주가가 쭉 내려오면\n무서워서\n그때 팔아요.",
+     "props": [
+      "chartdown",
+      "T:2,000원:blue"
+     ],
+     "pose": "shrug",
+     "say": "주가가 쭉 내려오면 무서워서 그때 팔아요."
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "비쌀 때 사서\n쌀 때 판 셈이죠.",
+     "props": [
+      "bill",
+      "arrowdown"
+     ],
+     "pose": "point"
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "올라가면 사고 싶고\n내려가면 팔고 싶은 게\n사람 마음이에요.",
+     "props": [
+      "people",
+      "scale"
+     ],
+     "pose": "think"
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "그래서 불안할 때\n한 번 더 생각해\n보세요.",
+     "props": [
+      "check",
+      "question"
+     ],
+     "pose": "pocket"
+    }
+   ]
+  }
+ ]
+}

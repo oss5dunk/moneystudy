@@ -35,7 +35,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 REPO = Path(__file__).resolve().parent.parent
 FPS = mr.FPS
 SR = mr.SR
-LEAD, TAIL, GAP = 0.3, 1.2, 0.10
+LEAD, TAIL = 0.3, 1.2
+GAP = 0.65  # silence between scenes (was 0.10; user asked for longer pauses between sentences, 2026-12-21). Write one sentence per scene.
 DUMMY = " 네."
 BGM_DB = -21  # BGM level relative to the narration RMS
 

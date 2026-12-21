@@ -27,10 +27,22 @@ const calculateDoodle: CalculateMetadataFunction<{ readonly file: string; readon
   return { durationInFrames: timeline.frames, fps: timeline.fps, props: { ...props, timeline } };
 };
 
+const NEW_THUMBS: ReadonlyArray<{
+  readonly name: string;
+  readonly line1: string;
+  readonly line2: string;
+  readonly props: string[];
+  readonly pose: "point" | "pocket" | "shrug" | "think";
+  readonly tagline: string;
+}> = [
+  { name: "2026-12-22-001", line1: "내가 사면", line2: "왜 떨어질까?", props: ["T:매수:blue", "chartdown", "question"], pose: "shrug", tagline: "단타가 어려운 이유" },
+  { name: "2026-12-22-002", line1: "주가는 올랐는데", line2: "왜 마이너스?", props: ["chartup", "T:-300만:red", "question"], pose: "think", tagline: "투자 비중의 함정" },
+];
+
 export const MyComposition = () => {
   return (
     <>
-      {["2026-10-23-001", "2026-10-23-002", "2026-10-31-001", "2026-11-06-001", "2026-11-06-002", "2026-11-06-003", "2026-11-06-004", "2026-12-15-001", "2026-12-15-002", "2026-12-15-003", "2026-12-15-004", "2026-12-15-005", "2026-12-15-006"].map((name) => (
+      {["2026-10-23-001", "2026-10-23-002", "2026-10-31-001", "2026-11-06-001", "2026-11-06-002", "2026-11-06-003", "2026-11-06-004", "2026-12-15-001", "2026-12-15-002", "2026-12-15-003", "2026-12-15-004", "2026-12-15-005", "2026-12-15-006", ...NEW_THUMBS.map((t) => t.name)].map((name) => (
         <Composition
           key={name}
           id={`Doodle-${name}`}
@@ -160,6 +172,18 @@ export const MyComposition = () => {
         height={1920}
         defaultProps={{ kicker: "쉬운 경제 60초", line1: "금리가 오르면", line2: "채권값은 왜?", props: ["T:금리:red", "arrowup", "T:채권:blue", "arrowdown"], pose: "point" as const, tagline: "채권 ETF 기초" }}
       />
+      {NEW_THUMBS.map((t) => (
+        <Composition
+          key={`thumb-${t.name}`}
+          id={`DThumb-${t.name}`}
+          component={DoodleThumb}
+          durationInFrames={30}
+          fps={30}
+          width={1080}
+          height={1920}
+          defaultProps={{ kicker: "쉬운 경제 60초", line1: t.line1, line2: t.line2, props: t.props, pose: t.pose, tagline: t.tagline }}
+        />
+      ))}
       <Composition
         id="Reel-2026-10-11-001"
         component={Reel}

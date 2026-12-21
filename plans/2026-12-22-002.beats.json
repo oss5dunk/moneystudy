@@ -1,0 +1,146 @@
+{
+ "title": "주가는 올랐는데 계좌는 마이너스",
+ "scenes": [
+  {
+   "beats": [
+    {
+     "text": "주가는 올랐는데\n내 계좌는\n왜 마이너스일까요?",
+     "props": [
+      "chartup",
+      "question"
+     ],
+     "pose": "shrug"
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "비밀은 얼마를\n넣었느냐에 있어요.",
+     "props": [
+      "moneybag",
+      "question"
+     ],
+     "pose": "think"
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "바닥일 땐 불안해서",
+     "props": [
+      "chartdown"
+     ],
+     "pose": "shrug"
+    },
+    {
+     "text": "백만 원만\n넣어요.",
+     "props": [
+      "T:100만 원:blue",
+      "coin"
+     ],
+     "pose": "point",
+     "say": "백만 원만 넣어요."
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "주가가 오르면\n확신이 생겨서\n점점 더 넣게 돼요.",
+     "props": [
+      "arrowup",
+      "coinstack"
+     ],
+     "pose": "point"
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "꼭대기에서는\n삼천만 원을\n한꺼번에 넣어요.",
+     "props": [
+      "T:3,000만 원:red",
+      "moneybag"
+     ],
+     "pose": "shrug",
+     "say": "꼭대기에서는 삼천만 원을 한꺼번에 넣어요."
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "백만 원으로\n오십만 원을 벌었어도,",
+     "props": [
+      "T:+50만 원:blue",
+      "piggy"
+     ],
+     "pose": "point",
+     "say": "백만 원으로 오십만 원을 벌었어도,"
+    },
+    {
+     "text": "삼천만 원이\n십 퍼센트만 내려도",
+     "props": [
+      "T:-10%:red",
+      "chartdown"
+     ],
+     "pose": "point",
+     "say": "삼천만 원이 십 퍼센트만 내려도"
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "삼백만 원을\n잃어요.",
+     "props": [
+      "T:-300만 원:red",
+      "bill"
+     ],
+     "pose": "shrug",
+     "say": "삼백만 원을 잃어요."
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "번 돈은 작은데\n잃는 돈은 크니까\n계좌가 마이너스예요.",
+     "props": [
+      "scale",
+      "arrowdown"
+     ],
+     "pose": "think"
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "해결법은\n나눠서 사는\n분할 매수예요.",
+     "props": [
+      "separate",
+      "coin"
+     ],
+     "pose": "point"
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "한 번에 다 넣지 말고\n조금씩 나눠 넣어\n보세요.",
+     "props": [
+      "calendar",
+      "coin",
+      "check"
+     ],
+     "pose": "pocket"
+    }
+   ]
+  }
+ ]
+}
