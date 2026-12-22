@@ -1,0 +1,15 @@
+{
+ "title": "실패해도 웃어주는 팀",
+ "scenes": [
+  {"beats": [{"text": "실패할 때 혼내는 팀과\n웃어주는 팀,\n어디가 더 잘될까요?", "props": ["people", "question"], "pose": "shrug"}]},
+  {"beats": [{"text": "사십 명이 함께 뛰는\n단체 줄넘기를\n떠올려 보세요.", "props": ["people", "T:40명:blue"], "pose": "point", "say": "사십 명이 함께 뛰는 단체 줄넘기를 떠올려 보세요."}]},
+  {"beats": [{"text": "단 한 명만 걸려도\n그 판은 실패예요.", "props": ["T:1명:red", "arrowdown"], "pose": "shrug", "say": "단 한 명만 걸려도 그 판은 실패예요."}]},
+  {"beats": [{"text": "이때 걸린 사람을\n크게 혼내면\n어떻게 될까요?", "props": ["question"], "pose": "think"}]},
+  {"beats": [{"text": "다음 판에는\n또 걸릴까 봐\n몸이 굳어요.", "props": ["arrowdown", "people"], "pose": "shrug"}]},
+  {"beats": [{"text": "몸이 굳으면 더 자주 걸리고\n팀은 점점 지쳐 가요.", "props": ["chartdown"], "pose": "think"}]},
+  {"beats": [{"text": "반대로 괜찮아,\n다시 하자며\n웃어주면 어떨까요?", "props": ["check", "people"], "pose": "point"}]},
+  {"beats": [{"text": "마음이 편해서\n다시 도전하고\n실력도 늘어요.", "props": ["chartup", "arrowup"], "pose": "point"}]},
+  {"beats": [{"text": "찰리 멍거는\n즐겁게 함께 일할 사람과\n일하라고 했어요.", "props": ["coin", "check"], "pose": "pocket"}]},
+  {"beats": [{"text": "오늘 우리 팀 분위기는\n어떤지 돌아보세요.", "props": ["people", "question"], "pose": "think"}]}
+ ]
+}

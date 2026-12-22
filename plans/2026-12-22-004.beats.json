@@ -1,0 +1,15 @@
+{
+ "title": "존경할 수 있는 리더의 조건",
+ "scenes": [
+  {"beats": [{"text": "리더 한 명이 잘못 가면\n팀 전체가 흔들린다는 거\n아세요?", "props": ["people", "question"], "pose": "shrug"}]},
+  {"beats": [{"text": "레밍이라는 쥐는\n앞에 가는 쥐를\n그대로 따라간다고 해요.", "props": ["T:레밍:blue", "people"], "pose": "point"}]},
+  {"beats": [{"text": "맨 앞 쥐가\n엉뚱한 곳으로 가면\n뒤따르는 쥐도 다 같이 가요.", "props": ["arrowright", "arrowdown"], "pose": "shrug"}]},
+  {"beats": [{"text": "팀도 마찬가지예요.\n리더가 방향을 잘못 잡으면\n모두가 같이 흔들려요.", "props": ["people", "arrowdown"], "pose": "think"}]},
+  {"beats": [{"text": "예를 들어 에이스가\n일억 원을 벌어 왔는데\n보너스가 신입과 같다면요?", "props": ["T:1억 원:blue", "bill", "question"], "pose": "shrug", "say": "예를 들어 에이스가 일억 원을 벌어 왔는데 보너스가 신입과 같다면요?"}]},
+  {"beats": [{"text": "에이스는\n인정받지 못했다고 느끼고\n신뢰를 잃어요.", "props": ["arrowdown", "scale"], "pose": "think"}]},
+  {"beats": [{"text": "결국 가장 일 잘하는 사람이\n먼저 떠나요.", "props": ["arrowright", "people"], "pose": "shrug"}]},
+  {"beats": [{"text": "찰리 멍거는\n존경하지 않는 사람을 위해\n일하지 말라고 했어요.", "props": ["coin", "check"], "pose": "pocket"}]},
+  {"beats": [{"text": "좋은 리더는\n인품과 실력을\n함께 갖춘 사람이에요.", "props": ["scale", "check"], "pose": "point"}]},
+  {"beats": [{"text": "내가 존경할 수 있는 리더인지\n한번 생각해 보세요.", "props": ["question", "people"], "pose": "think"}]}
+ ]
+}
