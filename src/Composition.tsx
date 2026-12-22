@@ -42,6 +42,8 @@ const NEW_THUMBS: ReadonlyArray<{
   { name: "2026-12-22-005", line1: "내가 안 살 건", line2: "남에게 팔지 마", props: ["shop", "T:NO:red", "coin"], pose: "pocket", tagline: "멍거의 커리어 1번 규칙" },
   { name: "2026-12-22-006", line1: "회사는 4배 컸는데", line2: "지수는 제자리?", props: ["building", "arrowright", "question"], pose: "shrug", tagline: "가치투자의 딜레마" },
   { name: "2026-12-22-007", line1: "국장 지수가 안 오른", line2: "이유 2가지", props: ["moneybag", "split", "question"], pose: "think", tagline: "주주환원 · 쪼개기 상장" },
+  { name: "2026-12-22-008", line1: "사장도 쫓겨나는", line2: "미국 이사회", props: ["people", "arrowright", "question"], pose: "shrug", tagline: "거버넌스 · 코리아 디스카운트" },
+  { name: "2026-12-22-009", line1: "왜 다들", line2: "부동산일까?", props: ["building", "scale", "stock"], pose: "think", tagline: "주식 vs 부동산" },
 ];
 
 export const MyComposition = () => {

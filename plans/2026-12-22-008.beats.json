@@ -1,0 +1,17 @@
+{
+ "title": "사장도 쫓겨나는 미국 이사회",
+ "scenes": [
+  {"beats": [{"text": "회사를 만든 사람도\n쫓겨날 수 있다는 거\n아세요?", "props": ["people", "question"], "pose": "shrug"}]},
+  {"beats": [{"text": "애플의 스티브 잡스도\n이사회에\n밀려난 적이 있어요.", "props": ["building", "arrowright"], "pose": "think"}]},
+  {"beats": [{"text": "이사회는\n주주를 대신해\n사장을 지켜보는 모임이에요.", "props": ["people", "check"], "pose": "point"}]},
+  {"beats": [{"text": "예를 들어 친구 열 명이\n돈을 모아\n분식집을 열었다고 해 볼게요.", "props": ["shop", "coin"], "pose": "point"}]},
+  {"beats": [{"text": "그런데 점장이\n자기한테만 좋은 결정을\n한다면요?", "props": ["T:점장:red", "question"], "pose": "shrug"}]},
+  {"beats": [{"text": "친구들을 대신해\n막아 줄 사람이\n필요하겠죠.", "props": ["scale", "check"], "pose": "think"}]},
+  {"beats": [{"text": "회사가 결정을 내리는 이 구조를\n거버넌스,\n우리말로 지배구조라고 해요.", "props": ["T:지배구조:blue", "building"], "pose": "point"}]},
+  {"beats": [{"text": "슈카는 한국 기업은\n이런 견제가\n잘 안 된다고 봤어요.", "props": ["scale", "arrowdown"], "pose": "shrug"}]},
+  {"beats": [{"text": "내 몫을\n먼저 챙겨 주지 않는 회사에\n누가 투자하고 싶을까요?", "props": ["moneybag", "question"], "pose": "think"}]},
+  {"beats": [{"text": "이렇게 한국 주식이\n낮게 평가받는 걸\n코리아 디스카운트라고 해요.", "props": ["stock", "arrowdown"], "pose": "point"}]},
+  {"beats": [{"text": "이천이십삼 년 말 이야기고\n그 뒤로 코스피는\n크게 올랐어요.", "props": ["calendar", "question"], "pose": "shrug"}]},
+  {"beats": [{"text": "투자하기 전에\n회사가 주주를 어떻게 대하는지\n살펴보세요.", "props": ["check", "people"], "pose": "point"}]}
+ ]
+}

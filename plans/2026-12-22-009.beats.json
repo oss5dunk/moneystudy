@@ -1,0 +1,149 @@
+{
+ "title": "왜 다들 부동산일까",
+ "scenes": [
+  {
+   "beats": [
+    {
+     "text": "왜 다들\n주식보다 부동산에\n돈을 넣을까요?",
+     "props": [
+      "building",
+      "question"
+     ],
+     "pose": "shrug"
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "코스피가 크게 오르기 전인\n이천이십삼 년 말의\n이야기예요.",
+     "props": [
+      "calendar",
+      "check"
+     ],
+     "pose": "point"
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "슈카는 시작하기는\n주식이 훨씬\n쉽다고 말해요.",
+     "props": [
+      "stock",
+      "check"
+     ],
+     "pose": "point"
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "예를 들어 만 원짜리 주식은\n만 원만 있으면\n바로 살 수 있죠.",
+     "props": [
+      "T:1만 원:blue",
+      "stock"
+     ],
+     "pose": "pocket"
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "반면에 집은 한 채를 사려면\n아주 큰돈이 들고\n대출도 필요해요.",
+     "props": [
+      "building",
+      "T:대출:red"
+     ],
+     "pose": "think"
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "또 주식은 바로 팔 수 있는데\n집은 살 사람을\n기다려야 하죠.",
+     "props": [
+      "calendar",
+      "arrowright"
+     ],
+     "pose": "shrug"
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "이렇게 현금으로\n빨리 바꿀 수 있는 정도를\n유동성이라고 해요.",
+     "props": [
+      "T:유동성:blue",
+      "bill"
+     ],
+     "pose": "point"
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "당시 부동산에 몰린 건\n주가가 오랫동안\n잘 안 올랐기 때문이래요.",
+     "props": [
+      "arrowright",
+      "question"
+     ],
+     "pose": "think"
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "집값은 자꾸 오르는데\n주식은 제자리라면\n여러분은 어디로 가겠어요?",
+     "props": [
+      "arrowup",
+      "building"
+     ],
+     "pose": "shrug"
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "주식 시장에 돈이 모이면\n회사는 성장할 자금을\n구하기 쉬워져요.",
+     "props": [
+      "moneybag",
+      "chartup"
+     ],
+     "pose": "point"
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "대신 주식은\n값이 크게 흔들려서\n손해를 볼 수도 있어요.",
+     "props": [
+      "chartdown",
+      "stock"
+     ],
+     "pose": "think"
+    }
+   ]
+  },
+  {
+   "beats": [
+    {
+     "text": "쉬운지만 보지 말고\n내가 견딜 수 있는지도\n따져 보세요.",
+     "props": [
+      "scale",
+      "check"
+     ],
+     "pose": "point"
+    }
+   ]
+  }
+ ]
+}
