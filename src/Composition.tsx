@@ -44,6 +44,12 @@ const NEW_THUMBS: ReadonlyArray<{
   { name: "2026-12-22-007", line1: "국장 지수가 안 오른", line2: "이유 2가지", props: ["moneybag", "split", "question"], pose: "think", tagline: "주주환원 · 쪼개기 상장" },
   { name: "2026-12-22-008", line1: "사장도 쫓겨나는", line2: "미국 이사회", props: ["people", "arrowright", "question"], pose: "shrug", tagline: "거버넌스 · 코리아 디스카운트" },
   { name: "2026-12-22-009", line1: "왜 다들", line2: "부동산일까?", props: ["building", "scale", "stock"], pose: "think", tagline: "주식 vs 부동산" },
+  { name: "2026-12-23-001", line1: "축의금 5만 원", line2: "민폐일까?", props: ["people", "T:5만?:red", "question"], pose: "shrug", tagline: "결혼식 밥값 계산" },
+  { name: "2026-12-23-002", line1: "내 재산은", line2: "몇 % 늘었지?", props: ["chartup", "calendar", "check"], pose: "point", tagline: "전체 수익률과 복리" },
+  { name: "2026-12-23-003", line1: "반토막 나면", line2: "얼마 벌어야?", props: ["chartdown", "T:100%:red", "question"], pose: "think", tagline: "손실이 무서운 이유" },
+  { name: "2026-12-23-004", line1: "구멍부터", line2: "막아라", props: ["moneybag", "arrowdown", "split"], pose: "point", tagline: "자산 배분" },
+  { name: "2026-12-23-005", line1: "방향 몰라도", line2: "되는 습관", props: ["split", "scale", "check"], pose: "point", tagline: "7대 3 리밸런싱" },
+  { name: "2026-12-23-006", line1: "급한 돈으로", line2: "투자하면?", props: ["calendar", "chartdown", "question"], pose: "shrug", tagline: "투자가 어려운 이유" },
 ];
 
 export const MyComposition = () => {
