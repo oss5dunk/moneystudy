@@ -5,7 +5,7 @@
   {"beats": [{"text": "예를 들어 내가 먹기도 싫은\n빵을 가게에서\n판다고 해 보세요.", "props": ["shop", "T:빵:red"], "pose": "point"}]},
   {"beats": [{"text": "처음엔 몇 개 팔려도\n맛없다는 소문은\n금방 퍼져요.", "props": ["people", "chartdown"], "pose": "shrug"}]},
   {"beats": [{"text": "손님은 다시 오지 않고\n가게는 결국\n문을 닫아요.", "props": ["shop", "arrowdown"], "pose": "think"}]},
-  {"beats": [{"text": "슈카친구들은 자기가 봐도\n지루한 영상은\n만들지 않는다고 해요.", "props": ["document", "check"], "pose": "point"}]},
+  {"beats": [{"text": "슈카친구들은 자기가 봐도\n지루한 영상은\n만들지 않는다고 해요.", "props": ["people", "check"], "pose": "point"}]},
   {"beats": [{"text": "보는 사람의 시간도\n돈처럼 소중하니까요.", "props": ["calendar", "coin"], "pose": "pocket"}]},
   {"beats": [{"text": "상장해서 돈만 챙겨\n빠져나가는 걸\n엑시트라고 해요.", "props": ["T:엑시트:blue", "arrowright", "moneybag"], "pose": "point", "say": "상장해서 돈만 챙겨 빠져나가는 걸 엑시트라고 해요."}]},
   {"beats": [{"text": "그러려고 상품을 부풀려 팔면\n결국 손님이 떠나요.", "props": ["stock", "arrowdown"], "pose": "shrug"}]},

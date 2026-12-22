@@ -122,7 +122,7 @@
     {
      "text": "해결법은\n나눠서 사는\n분할 매수예요.",
      "props": [
-      "separate",
+      "split",
       "coin"
      ],
      "pose": "point"

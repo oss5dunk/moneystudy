@@ -1,0 +1,17 @@
+{
+ "title": "지수가 제자리인 이유 2가지",
+ "scenes": [
+  {"beats": [{"text": "회사는 돈을 버는데\n지수는 왜\n제자리일까요?", "props": ["chartup", "question"], "pose": "shrug"}]},
+  {"beats": [{"text": "첫 번째 이유는\n낮은 주주환원율이에요.", "props": ["T:이유 1:blue", "moneybag"], "pose": "point"}]},
+  {"beats": [{"text": "주주환원은\n번 돈을 주주와\n나누는 거예요.", "props": ["coin", "people"], "pose": "pocket"}]},
+  {"beats": [{"text": "예를 들어 어떤 회사가\n백 원을 벌었다고\n가정해 볼게요.", "props": ["T:100원:blue", "coin"], "pose": "point", "say": "예를 들어 어떤 회사가 백 원을 벌었다고 가정해 볼게요."}]},
+  {"beats": [{"text": "미국이나 대만보다\n한국 기업은 나누는 비중이\n낮아요.", "props": ["people", "arrowdown"], "pose": "shrug"}]},
+  {"beats": [{"text": "회사가 번 돈이\n내 몫으로 오지 않으면\n주가는 힘을 받기 어려워요.", "props": ["moneybag", "chartdown"], "pose": "think"}]},
+  {"beats": [{"text": "두 번째 이유는\n쪼개기 상장이에요.", "props": ["T:이유 2:red", "split"], "pose": "point"}]},
+  {"beats": [{"text": "한 회사의 사업 부문을\n따로 떼어 새로\n상장하는 거예요.", "props": ["building", "split"], "pose": "point"}]},
+  {"beats": [{"text": "예를 들어 피자 한 판을\n두 판으로 나눠 팔아도\n피자 양은 그대로예요.", "props": ["coinstack", "split"], "pose": "think"}]},
+  {"beats": [{"text": "그런데 숫자로는\n회사가 둘이 되어\n시가총액이 커 보여요.", "props": ["coinstack", "arrowup"], "pose": "shrug"}]},
+  {"beats": [{"text": "그래도 내 주식 가치가\n그만큼 오른 건 아니에요.", "props": ["question", "scale"], "pose": "think"}]},
+  {"beats": [{"text": "주주를 지키는 제도가\n나아져야 증시도\n살아나요.", "props": ["check", "people"], "pose": "pocket"}]}
+ ]
+}

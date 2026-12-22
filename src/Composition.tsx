@@ -40,6 +40,8 @@ const NEW_THUMBS: ReadonlyArray<{
   { name: "2026-12-22-003", line1: "실패해도 웃어주는", line2: "팀이 이긴다", props: ["people", "check", "chartup"], pose: "point", tagline: "찰리 멍거의 조직 원칙" },
   { name: "2026-12-22-004", line1: "존경할 수 있는", line2: "리더의 조건", props: ["people", "scale", "question"], pose: "think", tagline: "찰리 멍거의 리더십" },
   { name: "2026-12-22-005", line1: "내가 안 살 건", line2: "남에게 팔지 마", props: ["shop", "T:NO:red", "coin"], pose: "pocket", tagline: "멍거의 커리어 1번 규칙" },
+  { name: "2026-12-22-006", line1: "회사는 4배 컸는데", line2: "지수는 제자리?", props: ["building", "arrowright", "question"], pose: "shrug", tagline: "가치투자의 딜레마" },
+  { name: "2026-12-22-007", line1: "국장 지수가 안 오른", line2: "이유 2가지", props: ["moneybag", "split", "question"], pose: "think", tagline: "주주환원 · 쪼개기 상장" },
 ];
 
 export const MyComposition = () => {

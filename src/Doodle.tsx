@@ -214,6 +214,13 @@ const Separate: React.FC = () => (
   </g>
 );
 
+const Split: React.FC = () => (
+  <g>
+    <path d="M90 40 A62 62 0 0 0 90 164 Z" fill="#cfe0ff" {...L} />
+    <path d="M110 40 A62 62 0 0 1 110 164 Z" fill="#ffe08a" {...L} />
+  </g>
+);
+
 const Bars: React.FC = () => (
   <g>
     <rect x="30" y="100" width="56" height="76" fill="#dcdfe5" {...L} />
@@ -258,6 +265,7 @@ const PROPS: Record<string, React.FC> = {
   scale: Scale,
   piggy: Piggy,
   separate: Separate,
+  split: Split,
   bars: Bars,
 };
 
