@@ -21,11 +21,28 @@ import sys
 import tempfile
 import time
 import urllib.parse
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from publish_reel import GRAPH, call, check_url  # noqa: E402
+
+
+KST = timezone(timedelta(hours=9))
+EARLY = timedelta(minutes=90)   # a run this close before the slot waits for it
+LATE = timedelta(hours=12)      # a missed slot can still be posted this long after it
+RECENT = timedelta(hours=3)     # a post this close before the slot already counts for it
+
+
+def slot_for(now, at):
+    """Return the daily slot (KST time `at`, "HH:MM") this run is responsible for, or None."""
+    hour, minute = map(int, at.split(":"))
+    now = now.astimezone(KST)
+    today = now.replace(hour=hour, minute=minute, second=0, microsecond=0)
+    if today - EARLY <= now < today:
+        return today
+    slot = today if now >= today else today - timedelta(days=1)
+    return slot if now - slot <= LATE else None
 
 
 def gh_api(path, *args, binary_to=None):
@@ -47,7 +64,19 @@ def main():
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--min-gap-hours", type=float, default=0,
                     help="skip if the account already posted within this many hours (lets the schedule retry safely)")
+    ap.add_argument("--at", help="post once a day at this Korea time (HH:MM); waits or catches up as needed")
     a = ap.parse_args()
+
+    slot = None
+    if a.at:
+        slot = slot_for(datetime.now(timezone.utc), a.at)
+        if slot is None:
+            print(f"skip: not near the daily {a.at} KST slot")
+            return
+        wait = (slot - datetime.now(timezone.utc)).total_seconds()
+        if wait > 0 and not a.dry_run:
+            print(f"waiting {wait / 60:.0f} min for {slot:%m-%d %H:%M} KST", flush=True)
+            time.sleep(wait)
 
     repo = os.environ.get("GITHUB_REPOSITORY") or sys.exit("GITHUB_REPOSITORY missing")
     token, uid = os.environ.get("IG_ACCESS_TOKEN", "").strip(), os.environ.get("IG_USER_ID", "").strip()
@@ -73,13 +102,16 @@ def main():
     me = call("GET", f"{GRAPH}/me?" + urllib.parse.urlencode({"fields": "user_id,username", "access_token": token}))
     if str(me.get("user_id")) != uid:
         sys.exit("IG_USER_ID does not match the token's account")
-    if a.min_gap_hours > 0:
+    if a.min_gap_hours > 0 or slot:
         latest = call("GET", f"{GRAPH}/me/media?" + urllib.parse.urlencode(
             {"fields": "timestamp", "limit": 1, "access_token": token})).get("data", [])
         if latest:
             ts = datetime.strptime(latest[0]["timestamp"], "%Y-%m-%dT%H:%M:%S%z")
             age_h = (datetime.now(timezone.utc) - ts).total_seconds() / 3600
             print(f"latest post on the account: {age_h:.1f} h ago")
+            if slot and ts >= slot - RECENT:
+                print(f"skip: the {slot:%m-%d %H:%M} KST slot already has a post")
+                return
             if age_h < a.min_gap_hours:
                 print(f"skip: already posted within {a.min_gap_hours:g} h")
                 return

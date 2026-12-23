@@ -1,10 +1,10 @@
 name: publish-reel
 # (re-registered under oss5dunk/moneystudy)
 
-# Posts the next queued reel (draft release `reel-*`) to Instagram once a day.
-# Posts one reel every 24 hours (not at a fixed clock time). The schedule just polls every
-# 15 minutes at off-peak minutes; each run is a no-op unless the account's last post is
-# 24h or older (--min-gap-hours 24). Delayed or dropped polls only shift the next post a bit.
+# Posts the next queued reel (draft release `reel-*`) to Instagram once a day at 20:00 KST.
+# GitHub's schedule is often late, so it polls every 15 minutes: a run shortly before 20:00
+# waits for it, and a missed slot is caught up by a later run (see scripts/publish_queued.py).
+
 on:
   schedule:
     - cron: "7,22,37,52 * * * *"
@@ -29,7 +29,7 @@ concurrency:
 jobs:
   publish:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 150
     steps:
       - uses: actions/checkout@v4
       - name: Post next queued reel
@@ -39,8 +39,10 @@ jobs:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run }}
-          MIN_GAP: ${{ github.event_name == 'schedule' && '24' || inputs.min_gap_hours || '0' }}
+          MIN_GAP: ${{ inputs.min_gap_hours || '0' }}
+          EVENT: ${{ github.event_name }}
         run: |
           args="--min-gap-hours $MIN_GAP"
+          if [ "$EVENT" = "schedule" ]; then args="--at 20:00"; fi
           if [ "$DRY_RUN" = "true" ]; then args="$args --dry-run"; fi
           python3 scripts/publish_queued.py $args
