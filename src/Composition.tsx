@@ -50,6 +50,9 @@ const NEW_THUMBS: ReadonlyArray<{
   { name: "2026-12-23-004", line1: "구멍부터", line2: "막아라", props: ["moneybag", "arrowdown", "split"], pose: "point", tagline: "자산 배분" },
   { name: "2026-12-23-005", line1: "방향 몰라도", line2: "되는 습관", props: ["split", "scale", "check"], pose: "point", tagline: "7대 3 리밸런싱" },
   { name: "2026-12-23-006", line1: "급한 돈으로", line2: "투자하면?", props: ["calendar", "chartdown", "question"], pose: "shrug", tagline: "투자가 어려운 이유" },
+  { name: "2026-12-23-007", line1: "파생상품은", line2: "원래 보험?", props: ["stock", "scale", "question"], pose: "shrug", tagline: "위험 넘기기 · 헤지" },
+  { name: "2026-12-23-008", line1: "옵션은 왜", line2: "녹아내릴까?", props: ["calendar", "chartdown", "question"], pose: "think", tagline: "만기와 시간 가치" },
+  { name: "2026-12-23-009", line1: "마녀의 날", line2: "무슨 일이?", props: ["calendar", "chartup", "chartdown"], pose: "think", tagline: "만기와 제로섬" },
 ];
 
 export const MyComposition = () => {
