@@ -1,15 +1,16 @@
 {
- "title": "회사는 커졌는데 지수는 제자리",
+ "title": "2023년 말, 회사는 커졌는데 지수는 제자리",
  "scenes": [
-  {"beats": [{"text": "기업 가치는 네 배가 됐는데\n내 주식은 왜\n제자리일까요?", "props": ["chartup", "question"], "pose": "shrug"}]},
+  {"beats": [{"text": "2023년 말, 기업 가치는\n네 배가 됐는데 왜\n지수는 제자리였을까요?", "props": ["chartup", "question"], "pose": "shrug", "say": "이천이십삼 년 말, 기업 가치는 네 배가 됐는데 왜 지수는 제자리였을까요?"}]},
   {"beats": [{"text": "먼저 가치투자가\n뭔지부터 알아볼게요.", "props": ["stock", "check"], "pose": "point"}]},
   {"beats": [{"text": "좋은 회사를 싸게 사서\n제값이 될 때까지\n기다리는 투자예요.", "props": ["moneybag", "calendar"], "pose": "pocket"}]},
   {"beats": [{"text": "예를 들어 만 원짜리 가치를\n오천 원에 산다고\n해 볼게요.", "props": ["T:5,000원:red", "coin"], "pose": "point", "say": "예를 들어 만 원짜리 가치를 오천 원에 산다고 해 볼게요."}]},
   {"beats": [{"text": "가격이 제값을 찾으면\n그만큼 이익이 나요.", "props": ["arrowup", "piggy"], "pose": "point"}]},
   {"beats": [{"text": "영상에서는 코스닥 시가총액이\n백조 원에서\n사백조 원 넘게 늘었대요.", "props": ["building", "T:4배:blue"], "pose": "think", "say": "영상에서는 코스닥 시가총액이 백조 원에서 사백조 원 넘게 늘었대요."}]},
-  {"beats": [{"text": "그런데 지수는\n십오 년 내내\n팔백 언저리에 머물렀어요.", "props": ["T:800대:red", "arrowright"], "pose": "shrug", "say": "그런데 지수는 십오 년 내내 팔백 언저리에 머물렀어요."}]},
+  {"beats": [{"text": "그런데 코스닥 지수는\n십오 년 전이나 그때나\n팔백대였대요.", "props": ["T:800대:red", "arrowright"], "pose": "shrug"}]},
   {"beats": [{"text": "회사는 커졌는데\n지수는 그대로라니,\n이상하죠?", "props": ["question", "building"], "pose": "think"}]},
   {"beats": [{"text": "그래서 가치투자만 믿고\n기다리면 답답할 수 있어요.", "props": ["calendar", "arrowdown"], "pose": "shrug"}]},
-  {"beats": [{"text": "그 이유는\n다음 영상에서\n알려 드릴게요.", "props": ["arrowright", "question"], "pose": "point"}]}
+  {"beats": [{"text": "참고로 2026년 12월 22일,\n코스피는 5,173으로 올랐지만\n코스닥은 744였어요.", "props": ["chartup", "chartdown"], "pose": "think", "say": "참고로 이천이십육 년 십이월 이십이 일, 코스피는 오천백칠십삼으로 올랐지만 코스닥은 칠백사십사였어요."}]},
+  {"beats": [{"text": "그때 짚은 이유는\n다음 영상에서\n알려 드릴게요.", "props": ["arrowright", "question"], "pose": "point"}]}
  ]
 }
