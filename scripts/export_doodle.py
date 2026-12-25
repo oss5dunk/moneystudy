@@ -23,6 +23,7 @@ import json
 import re
 import subprocess
 import sys
+import time
 from pathlib import Path
 
 import numpy as np
@@ -39,6 +40,8 @@ LEAD, TAIL = 0.3, 1.2
 GAP = 0.65  # silence between scenes (was 0.10; user asked for longer pauses between sentences, 2026-12-21). Write one sentence per scene.
 DUMMY = " 네."
 BGM_DB = -21  # BGM level relative to the narration RMS
+MIN_GAP_MS = 200  # pause between the sentence and the dummy word; shorter means the cut is not trustworthy
+RETAKES = 3
 
 
 def say_of(b):
@@ -97,6 +100,38 @@ def cut_at_ending(w):
     return out, "FALLBACK (no dummy gap found)"
 
 
+def load_voice(path):
+    """One cached take, with leading silence and the dummy word removed."""
+    w = mr.read_wav(path)[0]
+    idx = np.where(np.abs(w) > 0.012)[0]
+    w = w[max(0, idx[0] - int(0.03 * SR)):] if len(idx) else w
+    return cut_at_ending(w)
+
+
+def bad_take(path):
+    """True when the dummy word was not cleanly separated: either it stays in (a stray "네"), or a
+    very short pause inside the sentence was mistaken for it and the real ending got cut."""
+    how = load_voice(path)[1]
+    m = re.search(r"gap (\d+) ms", how)
+    return m is None or int(m[1]) < MIN_GAP_MS
+
+
+def run_tts_checked(items, cache):
+    """run_tts, then redo freshly generated takes that bad_take rejects (older takes are kept as is)."""
+    new = [i for i, _ in items if not (cache / (i + ".wav")).exists()]
+    for attempt in range(RETAKES + 1):
+        mr.run_tts(items, str(cache), str(SKILL / "assets" / "ref_voice.wav"), str(SKILL / "assets" / "ref_voice.txt"))
+        bad = [i for i in new if bad_take(str(cache / (i + ".wav")))]
+        if not bad or attempt == RETAKES:
+            break
+        (cache / "rejected").mkdir(exist_ok=True)
+        for i in bad:
+            print(f"  retake {i} (attempt {attempt + 1})", flush=True)
+            (cache / (i + ".wav")).replace(cache / "rejected" / f"{i}.{int(time.time())}.wav")
+    for i in bad:
+        print(f"!! {i} still bad after {RETAKES} retakes: reword this scene")
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("beats")
@@ -112,15 +147,12 @@ def main():
         sc["_say"] = text
         sc["_id"] = mr.sent_id("dd", si, 0, text)
         items.append((sc["_id"], text))
-    mr.run_tts(items, str(cache), str(SKILL / "assets" / "ref_voice.wav"), str(SKILL / "assets" / "ref_voice.txt"))
+    run_tts_checked(items, cache)
 
     track = np.zeros(int(LEAD * SR), dtype=np.float32)
     beats = []
     for sc in plan["scenes"]:
-        w = mr.read_wav(str(cache / (sc["_id"] + ".wav")))[0]
-        idx = np.where(np.abs(w) > 0.012)[0]
-        w = w[max(0, idx[0] - int(0.03 * SR)):] if len(idx) else w
-        w, how = cut_at_ending(w)
+        w, how = load_voice(str(cache / (sc["_id"] + ".wav")))
         print(f"  scene {sc['_id']}: {len(w) / SR:.2f}s ({how})")
         t0 = len(track) / SR
         track = np.concatenate([track, w, np.zeros(int(GAP * SR), dtype=np.float32)])

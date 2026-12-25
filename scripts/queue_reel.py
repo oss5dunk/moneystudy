@@ -36,7 +36,8 @@ READY.mkdir(parents=True, exist_ok=True)
 mp4 = READY / f"{a.name}.mp4"
 cap = READY / f"{a.name}_caption.txt"
 shutil.copy2(takes[v], mp4)
-shutil.copy2(caption, cap)
+# user, 2026-12-25: never tag the source channel
+cap.write_text(re.sub(r"[ \t]*#슈카(월드|친구들)?(?![가-힣])", "", caption.read_text(encoding="utf-8-sig")), encoding="utf-8")
 files = [mp4, cap]
 if (d / "thumbnail.png").is_file():
     thumb = READY / f"{a.name}_thumbnail.png"

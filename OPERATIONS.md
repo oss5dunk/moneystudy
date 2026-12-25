@@ -54,7 +54,9 @@ Instagram `@donbyeong.sangryeon`에 쉬운 경제 릴스를 하루 한 편씩 �
 - 프로젝트: `D:\Claude\moneystudy\repo` (git 저장소 = Remotion 프로젝트 하나, node_modules 포함)
   - 렌더링에서 바꾼 `src/` 파일은 git 사본으로 복사한 뒤 커밋합니다.
 - 기획: `youtube-to-reels` 스킬 `plan.py`(Gemini, 무료 한도 하루 20회 — 한 번에 하나씩 실행). 계획 파일은 `plans/`.
-- 음성: `export_remotion.py` → qwen3-tts(CPU, 영상 한 편에 약 10~15분).
+- 음성: `python -X utf8 scripts/export_doodle.py plans/<이름>.beats.json --name <이름>` → qwen3-tts(CPU, 영상 한 편에 약 10~15분). 장면마다 붙인 더미 "네"가 깔끔히 안 잘리면 그 장면은 자동으로 다시 생성해요.
+- **음성 검수(렌더 전 필수):** `python -X utf8 scripts/listen_voice.py <이름>` — Gemini가 직접 듣고 말 반복·군더더기 "네"·잘림을 찾아요. 받아쓰기 검수는 이런 걸 놓쳐요. 걸린 장면은 캐시 wav를 치우고 다시 생성.
+- **내용 규칙(2026-12-25):** 원본 영상을 옮기듯 만들지 않아요. 핵심 개념만 가져오고 예시는 새로 만들어요. 나레이션에 진행자·채널 이름이나 "영상에서는"을 쓰지 않고, 해시태그에 원본 채널명(#슈카월드)을 넣지 않아요.
 - 렌더: `python scripts/render_reel.py <이름>` (매번 `media/drafts/<이름>/vN.mp4`로 새 버전 저장 + 썸네일). 캡션은 `media/drafts/<이름>/caption.txt`.
 - 썸네일 제목 규칙: `Composition.tsx`의 `Thumb-*`는 line1/line2 두 줄로만 쓰고 한 줄은 한글 약 9자 이하. 글자 크기는 자동으로 줄어들고(168→100px), 그래도 안 들어가면 렌더가 오류로 멈춰요. 큐에 넣기 전에 `thumbnail.png`를 눈으로 확인하고, 이미 올라간 릴스의 커버는 API로 못 바꿔요(인스타 앱에서 수동).
 - 화면 하단(viewBox y≈590 아래)은 제목 카드에 가려지므로 라벨은 그 위에 둡니다.
